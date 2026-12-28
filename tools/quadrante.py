@@ -65,10 +65,12 @@ def main():
     ore=lambda col,ex='':text('[HOUR_0_23_Z]',P(66-side),P(196-BIG/2)-hh//2,230,hh,fs,col,'START',ex); minu=lambda col,ex='':text('[MINUTE_Z]',P(MX-side),P(TOP+BIG/2)-hh//2,230,hh,fs,col,'START',ex)
     hw=f'({wid("[HOUR_TENS_DIGIT]")} + {wid("[HOUR_UNITS_DIGIT]")})'; mr=esc(f'{(MX+TR*BIG/100+8)*K+14-150:.2f} + ({wid("[MINUTE_TENS_DIGIT]")} + {wid("[MINUTE_UNITS_DIGIT]")}) * {BIG/100*K:.4f}')
     veli=cond([(f'{hw} <= {int((216-66)/.968)-TR}',anim('velo_ore_s',48,78,214,106)),(f'{hw} <= {int((250-66)/.968)-TR}',anim('velo_ore_m',48,78,214,106))],anim('velo_ore_l',48,78,214,106))
+    # con PROVA=1 si usano valori finti e si mostrano i valori grezzi (solo per il collaudo)
+    dbg=os.environ.get('PROVA'); spia=[f'<PartText x="110" y="{20+i*17}" width="180" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="13" color="#ffffffff"><Template>%s<Parameter expression="{esc(e)}"/></Template></Font></Text></PartText>' for i,e in enumerate(['[HEART_RATE]','[HEART_RATE] >= 10 ? "SI" : "NO"','numberFormat("0", round([HEART_RATE]))','[STEP_COUNT]'])] if dbg=='spia' else []
     vivo=''.join([img('sfondo',0,0,396,396),anim('intro_cielo',0,0,396,199),anim('intro_deserto',0,199,396,197),
-        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), pl, ore(CREMA),minu(ARAN),
+        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), pl, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-4,P(TOP)-6,204,98),
         cond([('[STEP_COUNT] >= 10000',steps(5)),('[STEP_COUNT] >= 1000',steps(4)),('[STEP_COUNT] >= 100',steps(3)),('[STEP_COUNT] >= 10',steps(2))],steps(1)),
-        cond([('[BATTERY_PERCENT] >= 100',batt(3)),('[BATTERY_PERCENT] >= 10',batt(2))],batt(1)), hr, veli, anim('velo_minuti',P(MX)-4,P(TOP)-6,204,98)])
+        cond([('[BATTERY_PERCENT] >= 100',batt(3)),('[BATTERY_PERCENT] >= 10',batt(2))],batt(1)), hr, *spia])
     riposo=img('riposo',0,0,396,396)+ore('b8ad9c')+minu('b0692d')
     xml=f'''<?xml version="1.0" encoding="utf-8"?>
 <!-- File generato da tools/quadrante.py: modificare lo script, non questo file. -->
@@ -77,5 +79,7 @@ def main():
 {group('attivo',vivo,extra=AMB0,attr='alpha="255"')}
 {group('riposo',riposo,extra='<Variant mode="AMBIENT" target="alpha" value="255"/>',attr='alpha="0"')}
 </Scene></WatchFace>'''
+    if dbg=='finti':
+        for k_,v_ in {'[STEP_COUNT]':'10890','[BATTERY_PERCENT]':'84','[HEART_RATE]':'128'}.items(): xml=xml.replace(k_,v_)
     open(f'{RES}/raw/watchface.xml','w').write(xml.replace('><','>\n<'))
 if __name__=='__main__': main()

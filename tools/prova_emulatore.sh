@@ -19,5 +19,8 @@ $A shell settings put global ambient_enabled 1; $A shell settings put secure doz
 $A shell input keyevent KEYCODE_SLEEP; sleep 6; $A exec-out screencap -p > out/b_riposo.png
 $A shell input keyevent KEYCODE_WAKEUP; for i in 0 1 2 3 4 5; do $A exec-out screencap -p > out/c_$i.png; sleep 0.7; done
 sleep 6; $A exec-out screencap -p > out/d_fine.png
+for v in spia finti; do $A install -r $v.apk; sleep 6; $A shell am broadcast -a com.google.android.wearable.app.DEBUG_SURFACE --es operation set-watchface --es watchFaceId $PK; sleep 12; for i in 0 1 2; do $A exec-out screencap -p > out/${v}_$i.png; sleep 0.6; done; done
+$A shell input keyevent KEYCODE_SLEEP; sleep 4; ( $A shell screenrecord --time-limit 12 --bit-rate 16000000 /sdcard/w.mp4 ) & R=$!; sleep 1; $A shell input keyevent KEYCODE_WAKEUP; wait $R; sleep 1; $A pull /sdcard/w.mp4 out/w.mp4
+$A shell dumpsys gfxinfo com.google.wear.watchface.runtime | head -30 > out/gfx.txt; $A shell dumpsys meminfo com.google.wear.watchface.runtime | grep -E 'TOTAL|Graphics|Native' > out/mem.txt
 $A logcat -d | grep -iE "watchface|WatchFace|dwf|$PK|heart" | grep -viE 'chatty' | tail -400 > out/log.txt
 exit 0

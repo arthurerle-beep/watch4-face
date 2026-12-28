@@ -23,6 +23,10 @@ def png(name,rgb,a):
 def rgba(rgb,a):
     a=np.clip(a,0,1); q=np.where(a>0,rgb/np.maximum(a,1e-6),0); return Image.fromarray((np.clip(np.concatenate([q,a],-1),0,1)*255+.5).astype(np.uint8),'RGBA')
 def webp(name,fr,dur,lossless=True,q=90):
+    """dur unica per tutti i fotogrammi: il runtime ignora durate diverse. Un pixel quasi nero alternato evita che
+    i fotogrammi uguali vengano fusi in uno solo piu' lungo."""
+    for i,f in enumerate(fr):
+        if i%2: v=f.getpixel((0,0)); f.putpixel((0,0),(max(v[0],2),*v[1:3],*((max(v[3],2),) if len(v)>3 else ())))
     fr[0].save(f'{DRW}/{name}.webp',save_all=True,append_images=fr[1:],duration=dur,loop=1,lossless=lossless,quality=q,method=4)
 def black(alpha): return rgba(np.zeros(alpha.shape+(3,),np.float32),alpha[...,None])
 
@@ -155,7 +159,7 @@ def reels():
     ow,oh=SW/K,SHH/K; name={}
     for f in FRAC:
         for seed in range(3):
-            rg=np.random.default_rng(int(f*1000)+seed*7919); st=[str(v) for v in rg.integers(0,10,80)]; stop=2.0+1.75*f; fr=[black(np.ones((SHH,SW),np.float32))]; du=[2000]; t=2.0; dt=1/30
+            rg=np.random.default_rng(int(f*1000)+seed*7919); st=[str(v) for v in rg.integers(0,10,80)]; stop=2.0+1.75*f; dt=1/30; fr=[black(np.ones((SHH,SW),np.float32)) for _ in range(60)]; t=2.0
             while t<4.25-1e-6:
                 o=opac(t/TOT); al=np.ones((SHH,SW),np.float32)
                 if t<stop-1e-6:
@@ -165,32 +169,29 @@ def reels():
                             for j in(-1,0,1): digit(x,st[(n0+j)%80],ow/2,(oh-DH)/2+(fz-j)*20*DH/15,DH,ARAN,.62*o)
                     a,b=layer(R,SW,SHH); fr.append(rgba(a,np.ones_like(b)))
                 else: fr.append(black(al*(1-o)))
-                du.append(33); t+=dt
-            fr.append(black(np.zeros((SHH,SW),np.float32))); du.append(50); n=f'rullo_{round(f*100):03d}_{"abc"[seed]}'; webp(n,fr,du); name[f,seed]=n
+                t+=dt
+            fr.append(black(np.zeros((SHH,SW),np.float32))); n=f'rullo_{round(f*100):03d}_{"abc"[seed]}'; webp(n,fr,33); name[f,seed]=n
     return name
-def veil(name,w,h,shape,op,fps=15):
+def veil(name,w,h,shape,op,fps=20):
     """velo nero che si dissolve; op(p)=opacita' raggiunta dal contenuto sotto"""
-    n=int(TOT*fps); fr=[]; du=[]; last=None
+    n=int(TOT*fps); fr=[]
     for i in range(n+1):
-        a=round(1-op(i/n),3)
-        if a==last: du[-1]+=round(1000/fps); continue
-        fr.append(black(shape*a)); du.append(round(1000/fps)); last=a
+        a=max(0,1-op(i/n)); fr.append(black(shape*a))
         if a<=0: break
-    webp(name,fr,du)
+    webp(name,fr,round(1000/fps))
 
 def main():
     os.makedirs(DRW,exist_ok=True); font(); s=Scene(); fin=s.at(1); rgb8(fin).save(f'{DRW}/sfondo.png')
     H=199                                                                  # taglio tra cielo e deserto
-    fps=20; fr=[rgb8(s.at(i/fps/TOT)[:H]) for i in range(int(.65*TOT*fps)+1)]; fr[-1]=rgb8(fin[:H]); webp('intro_cielo',fr,50,False,92)
-    k0=int(.45*TOT*fps); fr=[rgb8(s.at(i/fps/TOT)[H:]) for i in range(k0,int(.85*TOT*fps)+1)]
-    head=[rgb8(s.at(i/5/TOT)[H:]) for i in range(int(k0/4))]; webp('intro_deserto',head+fr,[200]*len(head)+[50]*len(fr),False,92)
+    fps=20; fr=[rgb8(s.at(i/fps/TOT)[:H]) for i in range(int(.65*TOT*fps)+1)]; fr[-1]=rgb8(fin[:H]); webp('intro_cielo',fr,50)
+    webp('intro_deserto',[rgb8(s.at(i/fps/TOT)[H:]) for i in range(int(.85*TOT*fps)+1)],50)
     # pianeta dei secondi: disco nero con bordo acceso verso destra (il quadrante lo orienta verso il sole)
     n=35; g=(np.mgrid[0:n,0:n].astype(np.float32)+.5-n/2)/K; dy,dx=g; r=np.hypot(dx,dy); R=18.7; ang=np.arctan2(dy,dx); disc=np.clip((R-r)*K+.5,0,1)[...,None]
     def ball(v):
         w=np.clip((v*1.4-np.clip(ang/PI+.5,0,1))/.4,0,1); w=w*w*(3-2*w); f=np.clip(np.cos(ang),0,1)**1.1
         rim=np.clip(1-np.abs(r-(R-.935))/1.7,0,1)*f*w*(.25+.75*v) if v>0 else 0*r
         return rgba(rim[...,None]*(RIM*.75+.25)*.95,np.maximum(disc,rim[...,None]))
-    ball(1).save(f'{DRW}/pianeta.png'); webp('pianeta_intro',[ball(0)]+[ball(ease(3.25+i/20,3.25,5)) for i in range(1,36)],[3250]+[50]*35)
+    ball(1).save(f'{DRW}/pianeta.png'); webp('pianeta_intro',[ball(ease(i/20,3.25,5)) for i in range(101)],50)
     # icone
     ic=lambda name,w,h,fn:png(name,*layer(fn,w,h))
     a=lambda v:v/K/2

@@ -16,11 +16,17 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Compila
         run: ./gradlew --no-daemon :app:assembleRelease && cp app/build/outputs/apk/release/app-release.apk doppia-alba.apk && ls -l doppia-alba.apk
+      - name: Versioni di collaudo
+        if: github.ref == 'refs/heads/quadrante'
+        run: |
+          pip install -q numpy opencv-python-headless pillow cairocffi fonttools shapely; mkdir -p /tmp/k; cp app/src/main/res/raw/watchface.xml /tmp/k/
+          for v in finti spia; do (cd tools && PROVA=$v python3 quadrante.py); ./gradlew --no-daemon -q :app:assembleRelease; cp app/build/outputs/apk/release/app-release.apk $v.apk; done
+          cp /tmp/k/watchface.xml app/src/main/res/raw/
       - name: Convalida il formato e la memoria
         run: |
           git clone -q --depth 1 https://github.com/google/watchface /tmp/wf
           (cd /tmp/wf/third_party/wff && ./gradlew -q :specification:validator:build && java -jar $(find . -name 'wff-validator*.jar' -o -name 'dwf-format*.jar' | grep build/libs | head -1) 2 $GITHUB_WORKSPACE/app/src/main/res/raw/watchface.xml) || echo "::warning::convalida non riuscita"
-          (cd /tmp/wf/play-validations && ./gradlew -q :memory-footprint:jar && java -jar memory-footprint/build/libs/memory-footprint.jar --watch-face $GITHUB_WORKSPACE/doppia-alba.apk --schema-version 2 --ambient-limit-mb 10 --active-limit-mb 100 --apply-v1-offload-limitations --estimate-optimization) || echo "::warning::controllo memoria non riuscito"
+          (cd /tmp/wf/play-validations && ./gradlew -q :memory-footprint:jar && java -jar $(find . -name 'memory-footprint*.jar' | grep build/libs | head -1) --watch-face $GITHUB_WORKSPACE/doppia-alba.apk --schema-version 2 --ambient-limit-mb 10 --active-limit-mb 100 --apply-v1-offload-limitations --estimate-optimization) || echo "::warning::controllo memoria non riuscito"
       - uses: actions/upload-artifact@v4
         with: { name: doppia-alba, path: doppia-alba.apk }
       - name: Prova su emulatore Wear OS 6

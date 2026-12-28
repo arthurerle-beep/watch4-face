@@ -51,6 +51,34 @@
 </PartText>
 <Condition>
 <Expressions>
+<Expression name="c0">(([HOUR_TENS_DIGIT] == 0 ? 102 : ([HOUR_TENS_DIGIT] == 1 ? 32 : ([HOUR_TENS_DIGIT] == 2 ? 71 : ([HOUR_TENS_DIGIT] == 3 ? 64 : ([HOUR_TENS_DIGIT] == 4 ? 71 : ([HOUR_TENS_DIGIT] == 5 ? 64 : ([HOUR_TENS_DIGIT] == 6 ? 75 : ([HOUR_TENS_DIGIT] == 7 ? 86 : ([HOUR_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([HOUR_UNITS_DIGIT] == 0 ? 102 : ([HOUR_UNITS_DIGIT] == 1 ? 32 : ([HOUR_UNITS_DIGIT] == 2 ? 71 : ([HOUR_UNITS_DIGIT] == 3 ? 64 : ([HOUR_UNITS_DIGIT] == 4 ? 71 : ([HOUR_UNITS_DIGIT] == 5 ? 64 : ([HOUR_UNITS_DIGIT] == 6 ? 75 : ([HOUR_UNITS_DIGIT] == 7 ? 86 : ([HOUR_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) &lt;= 141</Expression>
+<Expression name="c1">(([HOUR_TENS_DIGIT] == 0 ? 102 : ([HOUR_TENS_DIGIT] == 1 ? 32 : ([HOUR_TENS_DIGIT] == 2 ? 71 : ([HOUR_TENS_DIGIT] == 3 ? 64 : ([HOUR_TENS_DIGIT] == 4 ? 71 : ([HOUR_TENS_DIGIT] == 5 ? 64 : ([HOUR_TENS_DIGIT] == 6 ? 75 : ([HOUR_TENS_DIGIT] == 7 ? 86 : ([HOUR_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([HOUR_UNITS_DIGIT] == 0 ? 102 : ([HOUR_UNITS_DIGIT] == 1 ? 32 : ([HOUR_UNITS_DIGIT] == 2 ? 71 : ([HOUR_UNITS_DIGIT] == 3 ? 64 : ([HOUR_UNITS_DIGIT] == 4 ? 71 : ([HOUR_UNITS_DIGIT] == 5 ? 64 : ([HOUR_UNITS_DIGIT] == 6 ? 75 : ([HOUR_UNITS_DIGIT] == 7 ? 86 : ([HOUR_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) &lt;= 177</Expression>
+</Expressions>
+<Compare expression="c0">
+<PartAnimatedImage x="48" y="78" width="214" height="106" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_ore_s" format="WEBP"/>
+</PartAnimatedImage>
+</Compare>
+<Compare expression="c1">
+<PartAnimatedImage x="48" y="78" width="214" height="106" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_ore_m" format="WEBP"/>
+</PartAnimatedImage>
+</Compare>
+<Default>
+<PartAnimatedImage x="48" y="78" width="214" height="106" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_ore_l" format="WEBP"/>
+</PartAnimatedImage>
+</Default>
+</Condition>
+<PartAnimatedImage x="91" y="220" width="204" height="98" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_minuti" format="WEBP"/>
+</PartAnimatedImage>
+<Condition>
+<Expressions>
 <Expression name="c0">[STEP_COUNT] >= 10000</Expression>
 <Expression name="c1">[STEP_COUNT] >= 1000</Expression>
 <Expression name="c2">[STEP_COUNT] >= 100</Expression>
@@ -695,34 +723,6 @@
 </Default>
 </Condition>
 </Group>
-<Condition>
-<Expressions>
-<Expression name="c0">(([HOUR_TENS_DIGIT] == 0 ? 102 : ([HOUR_TENS_DIGIT] == 1 ? 32 : ([HOUR_TENS_DIGIT] == 2 ? 71 : ([HOUR_TENS_DIGIT] == 3 ? 64 : ([HOUR_TENS_DIGIT] == 4 ? 71 : ([HOUR_TENS_DIGIT] == 5 ? 64 : ([HOUR_TENS_DIGIT] == 6 ? 75 : ([HOUR_TENS_DIGIT] == 7 ? 86 : ([HOUR_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([HOUR_UNITS_DIGIT] == 0 ? 102 : ([HOUR_UNITS_DIGIT] == 1 ? 32 : ([HOUR_UNITS_DIGIT] == 2 ? 71 : ([HOUR_UNITS_DIGIT] == 3 ? 64 : ([HOUR_UNITS_DIGIT] == 4 ? 71 : ([HOUR_UNITS_DIGIT] == 5 ? 64 : ([HOUR_UNITS_DIGIT] == 6 ? 75 : ([HOUR_UNITS_DIGIT] == 7 ? 86 : ([HOUR_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) &lt;= 141</Expression>
-<Expression name="c1">(([HOUR_TENS_DIGIT] == 0 ? 102 : ([HOUR_TENS_DIGIT] == 1 ? 32 : ([HOUR_TENS_DIGIT] == 2 ? 71 : ([HOUR_TENS_DIGIT] == 3 ? 64 : ([HOUR_TENS_DIGIT] == 4 ? 71 : ([HOUR_TENS_DIGIT] == 5 ? 64 : ([HOUR_TENS_DIGIT] == 6 ? 75 : ([HOUR_TENS_DIGIT] == 7 ? 86 : ([HOUR_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([HOUR_UNITS_DIGIT] == 0 ? 102 : ([HOUR_UNITS_DIGIT] == 1 ? 32 : ([HOUR_UNITS_DIGIT] == 2 ? 71 : ([HOUR_UNITS_DIGIT] == 3 ? 64 : ([HOUR_UNITS_DIGIT] == 4 ? 71 : ([HOUR_UNITS_DIGIT] == 5 ? 64 : ([HOUR_UNITS_DIGIT] == 6 ? 75 : ([HOUR_UNITS_DIGIT] == 7 ? 86 : ([HOUR_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) &lt;= 177</Expression>
-</Expressions>
-<Compare expression="c0">
-<PartAnimatedImage x="48" y="78" width="214" height="106" >
-<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="velo_ore_s" format="WEBP"/>
-</PartAnimatedImage>
-</Compare>
-<Compare expression="c1">
-<PartAnimatedImage x="48" y="78" width="214" height="106" >
-<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="velo_ore_m" format="WEBP"/>
-</PartAnimatedImage>
-</Compare>
-<Default>
-<PartAnimatedImage x="48" y="78" width="214" height="106" >
-<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="velo_ore_l" format="WEBP"/>
-</PartAnimatedImage>
-</Default>
-</Condition>
-<PartAnimatedImage x="91" y="220" width="204" height="98" >
-<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="velo_minuti" format="WEBP"/>
-</PartAnimatedImage>
 </Group>
 <Group name="riposo" x="0" y="0" width="396" height="396" alpha="0">
 <Variant mode="AMBIENT" target="alpha" value="255"/>
