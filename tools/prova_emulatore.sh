@@ -22,6 +22,9 @@ $A shell settings put global ambient_enabled 1; $A shell settings put secure doz
 $A shell input keyevent KEYCODE_SLEEP; sleep 6; $A exec-out screencap -p > out/b_riposo.png
 $A shell input keyevent KEYCODE_WAKEUP; for i in 0 1 2 3 4 5; do $A exec-out screencap -p > out/c_$i.png; sleep 0.7; done
 sleep 6; $A exec-out screencap -p > out/d_fine.png
+$A shell am broadcast -a "whs.USE_SENSOR_PROVIDERS" com.google.android.wearable.healthservices; $A emu sensor status >> out/info.txt 2>&1
+for b in 70 72 75 75 75 75; do $A emu sensor set heart-rate $b >> out/info.txt 2>&1; sleep 1; done
+( for k in $(seq 1 60); do $A emu sensor set heart-rate $((74 + k % 3)) >/dev/null 2>&1; sleep 1; done ) &
 for v in spia finti; do $A install -r $v.apk; sleep 6; $A shell am broadcast -a com.google.android.wearable.app.DEBUG_SURFACE --es operation set-watchface --es watchFaceId $PK; sleep 25; for i in 0 1 2; do $A exec-out screencap -p > out/${v}_$i.png; sleep 0.6; done; done
 $A shell input keyevent KEYCODE_SLEEP; sleep 4; ( $A shell screenrecord --time-limit 12 --bit-rate 16000000 /sdcard/w.mp4 ) & R=$!; sleep 1; $A shell input keyevent KEYCODE_WAKEUP; wait $R; sleep 1; $A pull /sdcard/w.mp4 out/w.mp4
 $A shell dumpsys gfxinfo com.google.wear.watchface.runtime | head -30 > out/gfx.txt; $A shell dumpsys meminfo com.google.wear.watchface.runtime | grep -E 'TOTAL|Graphics|Native' > out/mem.txt
