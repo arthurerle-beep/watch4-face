@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File generato da tools/quadrante.py: modificare lo script, non questo file. -->
+<WatchFace width="396" height="396" clipShape="CIRCLE">
+<Metadata key="CLOCK_TYPE" value="DIGITAL"/>
+<Metadata key="PREVIEW_TIME" value="10:09:20"/>
+<Scene backgroundColor="#ff000000">
+<Group name="attivo" x="0" y="0" width="396" height="396" alpha="255">
+<Variant mode="AMBIENT" target="alpha" value="0"/>
+<PartImage x="0" y="0" width="396" height="396" >
+<Image resource="sfondo"/>
+</PartImage>
+<PartAnimatedImage x="0" y="0" width="396" height="199" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="intro_cielo" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="0" y="199" width="396" height="197" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="intro_deserto" format="WEBP"/>
+</PartAnimatedImage>
+<PartImage x="0" y="205" width="150" height="124" >
+<Transform target="x" value="-22.85 + (([MINUTE_TENS_DIGIT] == 0 ? 102 : ([MINUTE_TENS_DIGIT] == 1 ? 32 : ([MINUTE_TENS_DIGIT] == 2 ? 71 : ([MINUTE_TENS_DIGIT] == 3 ? 64 : ([MINUTE_TENS_DIGIT] == 4 ? 71 : ([MINUTE_TENS_DIGIT] == 5 ? 64 : ([MINUTE_TENS_DIGIT] == 6 ? 75 : ([MINUTE_TENS_DIGIT] == 7 ? 86 : ([MINUTE_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([MINUTE_UNITS_DIGIT] == 0 ? 102 : ([MINUTE_UNITS_DIGIT] == 1 ? 32 : ([MINUTE_UNITS_DIGIT] == 2 ? 71 : ([MINUTE_UNITS_DIGIT] == 3 ? 64 : ([MINUTE_UNITS_DIGIT] == 4 ? 71 : ([MINUTE_UNITS_DIGIT] == 5 ? 64 : ([MINUTE_UNITS_DIGIT] == 6 ? 75 : ([MINUTE_UNITS_DIGIT] == 7 ? 86 : ([MINUTE_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) * 0.8518"/>
+<Image resource="ombra_minuti"/>
+</PartImage>
+<Group name="orbita" x="0" y="0" width="396" height="396" pivotX="0.5" pivotY="0.5">
+<Transform target="angle" value="([SECOND_MILLISECOND] * 6)"/>
+<PartImage x="180" y="2" width="35" height="35" pivotX="0.5" pivotY="0.5">
+<Transform target="angle" value="atan((203 * cos((([SECOND_MILLISECOND] * 6) * 0.0174532925))) / (103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925)))) * 57.29578 + ((103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925))) &lt; 0 ? 180 : 0) - ([SECOND_MILLISECOND] * 6)"/>
+<Image resource="pianeta"/>
+</PartImage>
+<PartAnimatedImage x="180" y="2" width="35" height="35" pivotX="0.5" pivotY="0.5">
+<Transform target="angle" value="atan((203 * cos((([SECOND_MILLISECOND] * 6) * 0.0174532925))) / (103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925)))) * 57.29578 + ((103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925))) &lt; 0 ? 180 : 0) - ([SECOND_MILLISECOND] * 6)"/>
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="pianeta_intro" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+<PartText x="53" y="67" width="230" height="126">
+<Text align="START" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="121.69" color="#fffff0d8">
+<Template>%s<Parameter expression="[HOUR_0_23_Z]"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="90" y="206" width="230" height="126">
+<Text align="START" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="121.69" color="#fff5923e">
+<Template>%s<Parameter expression="[MINUTE_Z]"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<Condition>
+<Expressions>
+<Expression name="c0">[STEP_COUNT] >= 10000</Expression>
+<Expression name="c1">[STEP_COUNT] >= 1000</Expression>
+<Expression name="c2">[STEP_COUNT] >= 100</Expression>
+<Expression name="c3">[STEP_COUNT] >= 10</Expression>
+</Expressions>
+<Compare expression="c0">
+<Group name="passi5" x="0" y="0" width="396" height="396" >
+<PartText x="53" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="238" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="256" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 2, 3)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="274" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 3, 4)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="293" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 4, 5)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="62" y="317" width="22" height="18" >
+<Image resource="ico_passi"/>
+</PartImage>
+<PartAnimatedImage x="61" y="312" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_020_b" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="244" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_040_c" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="262" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_060_a" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="280" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_080_b" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="299" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_c" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Compare expression="c1">
+<Group name="passi4" x="0" y="0" width="396" height="396" >
+<PartText x="53" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="242" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="265" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 2, 3)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="288" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 3, 4)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="62" y="317" width="22" height="18" >
+<Image resource="ico_passi"/>
+</PartImage>
+<PartAnimatedImage x="61" y="312" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_025_a" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="248" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_050_b" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="271" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_075_c" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="294" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Compare expression="c2">
+<Group name="passi3" x="0" y="0" width="396" height="396" >
+<PartText x="53" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="242" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="265" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 2, 3)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="62" y="294" width="22" height="18" >
+<Image resource="ico_passi"/>
+</PartImage>
+<PartAnimatedImage x="61" y="289" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_033_b" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="248" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_067_c" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="271" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Compare expression="c3">
+<Group name="passi2" x="0" y="0" width="396" height="396" >
+<PartText x="53" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="53" y="242" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="62" y="271" width="22" height="18" >
+<Image resource="ico_passi"/>
+</PartImage>
+<PartAnimatedImage x="61" y="266" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_050_b" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="248" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_c" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Default>
+<Group name="passi1" x="0" y="0" width="396" height="396" >
+<PartText x="53" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, clamp([STEP_COUNT], 0, 99999)), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="62" y="248" width="22" height="18" >
+<Image resource="ico_passi"/>
+</PartImage>
+<PartAnimatedImage x="61" y="243" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="64" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Default>
+</Condition>
+<Condition>
+<Expressions>
+<Expression name="c0">[BATTERY_PERCENT] >= 100</Expression>
+<Expression name="c1">[BATTERY_PERCENT] >= 10</Expression>
+</Expressions>
+<Compare expression="c0">
+<Group name="batteria3" x="0" y="0" width="396" height="396" >
+<PartText x="27" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, [BATTERY_PERCENT]), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="27" y="239" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, [BATTERY_PERCENT]), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="27" y="258" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, [BATTERY_PERCENT]), 2, 3)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="38" y="285" width="18" height="26" >
+<Image resource="ico_batteria_corpo"/>
+</PartImage>
+<PartImage x="38" y="285" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 0 ? 255 : 64"/>
+<Image resource="ico_batteria_0"/>
+</PartImage>
+<PartImage x="38" y="285" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 33 ? 255 : 64"/>
+<Image resource="ico_batteria_1"/>
+</PartImage>
+<PartImage x="38" y="285" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 66 ? 255 : 64"/>
+<Image resource="ico_batteria_2"/>
+</PartImage>
+<PartAnimatedImage x="35" y="284" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="38" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_033_b" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="38" y="245" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_067_c" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="38" y="264" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Compare expression="c1">
+<Group name="batteria2" x="0" y="0" width="396" height="396" >
+<PartText x="27" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, [BATTERY_PERCENT]), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="27" y="242" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, [BATTERY_PERCENT]), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="38" y="272" width="18" height="26" >
+<Image resource="ico_batteria_corpo"/>
+</PartImage>
+<PartImage x="38" y="272" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 0 ? 255 : 64"/>
+<Image resource="ico_batteria_0"/>
+</PartImage>
+<PartImage x="38" y="272" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 33 ? 255 : 64"/>
+<Image resource="ico_batteria_1"/>
+</PartImage>
+<PartImage x="38" y="272" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 66 ? 255 : 64"/>
+<Image resource="ico_batteria_2"/>
+</PartImage>
+<PartAnimatedImage x="35" y="271" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="38" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_050_b" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="38" y="248" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_c" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Default>
+<Group name="batteria1" x="0" y="0" width="396" height="396" >
+<PartText x="27" y="219" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, [BATTERY_PERCENT]), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartImage x="38" y="249" width="18" height="26" >
+<Image resource="ico_batteria_corpo"/>
+</PartImage>
+<PartImage x="38" y="249" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 0 ? 255 : 64"/>
+<Image resource="ico_batteria_0"/>
+</PartImage>
+<PartImage x="38" y="249" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 33 ? 255 : 64"/>
+<Image resource="ico_batteria_1"/>
+</PartImage>
+<PartImage x="38" y="249" width="18" height="26" >
+<Transform target="alpha" value="[BATTERY_PERCENT] > 66 ? 255 : 64"/>
+<Image resource="ico_batteria_2"/>
+</PartImage>
+<PartAnimatedImage x="35" y="248" width="24" height="28" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_icona" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="38" y="225" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Default>
+</Condition>
+<Group name="battito" x="0" y="206" width="50" height="150" >
+<Transform target="x" value="103.60 + (([MINUTE_TENS_DIGIT] == 0 ? 102 : ([MINUTE_TENS_DIGIT] == 1 ? 32 : ([MINUTE_TENS_DIGIT] == 2 ? 71 : ([MINUTE_TENS_DIGIT] == 3 ? 64 : ([MINUTE_TENS_DIGIT] == 4 ? 71 : ([MINUTE_TENS_DIGIT] == 5 ? 64 : ([MINUTE_TENS_DIGIT] == 6 ? 75 : ([MINUTE_TENS_DIGIT] == 7 ? 86 : ([MINUTE_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([MINUTE_UNITS_DIGIT] == 0 ? 102 : ([MINUTE_UNITS_DIGIT] == 1 ? 32 : ([MINUTE_UNITS_DIGIT] == 2 ? 71 : ([MINUTE_UNITS_DIGIT] == 3 ? 64 : ([MINUTE_UNITS_DIGIT] == 4 ? 71 : ([MINUTE_UNITS_DIGIT] == 5 ? 64 : ([MINUTE_UNITS_DIGIT] == 6 ? 75 : ([MINUTE_UNITS_DIGIT] == 7 ? 86 : ([MINUTE_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) * 0.8518"/>
+<PartImage x="0" y="0" width="50" height="120" >
+<Image resource="ombra_battito"/>
+</PartImage>
+<Condition>
+<Expressions>
+<Expression name="c0">[HEART_RATE] >= 100</Expression>
+<Expression name="c1">[HEART_RATE] >= 10</Expression>
+</Expressions>
+<Compare expression="c0">
+<Group name="hr3" x="0" y="0" width="50" height="150" >
+<Group name="cifra_battito3_0" x="5" y="13" width="40" height="30" >
+<Group name="trema3_0" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
+<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
+<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<PartText x="0" y="0" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Group>
+<Group name="cifra_battito3_1" x="5" y="36" width="40" height="30" >
+<Group name="trema3_1" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
+<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
+<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<PartText x="0" y="0" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 4) % 5)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Group>
+<Group name="cifra_battito3_2" x="5" y="59" width="40" height="30" >
+<Group name="trema3_2" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
+<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
+<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<PartText x="0" y="0" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 7) % 10)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 2, 3)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Group>
+<PartImage x="6" y="85" width="38" height="38" >
+<Image resource="batt_base"/>
+</PartImage>
+<Group name="massa3" x="6" y="85" width="38" height="38" >
+<Transform target="y" value="85 - 7.99 * (([MILLISECOND] / 1000) &lt; 0.9 ? clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1) * clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1) * (3 - 2 * clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1)) : 1 - ((([MILLISECOND] / 1000) - 0.9) / 0.1) * ((([MILLISECOND] / 1000) - 0.9) / 0.1))"/>
+<PartImage x="0" y="0" width="38" height="38" >
+<Image resource="batt_massa"/>
+</PartImage>
+</Group>
+<PartImage x="6" y="85" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 0 &amp;&amp; [MILLISECOND] &lt; 90 ? 255 : 0"/>
+<Image resource="batt_onda_0"/>
+</PartImage>
+<PartImage x="6" y="85" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 90 &amp;&amp; [MILLISECOND] &lt; 180 ? 255 : 0"/>
+<Image resource="batt_onda_1"/>
+</PartImage>
+<PartImage x="6" y="85" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 180 &amp;&amp; [MILLISECOND] &lt; 270 ? 255 : 0"/>
+<Image resource="batt_onda_2"/>
+</PartImage>
+<PartImage x="6" y="85" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 270 &amp;&amp; [MILLISECOND] &lt; 360 ? 255 : 0"/>
+<Image resource="batt_onda_3"/>
+</PartImage>
+<PartImage x="6" y="85" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 360 &amp;&amp; [MILLISECOND] &lt; 450 ? 255 : 0"/>
+<Image resource="batt_onda_4"/>
+</PartImage>
+<PartAnimatedImage x="6" y="85" width="38" height="38" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_battitore" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="16" y="19" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_033_c" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="16" y="42" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_067_a" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="16" y="65" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_b" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Compare expression="c1">
+<Group name="hr2" x="0" y="0" width="50" height="150" >
+<Group name="cifra_battito2_0" x="5" y="13" width="40" height="30" >
+<Group name="trema2_0" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
+<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
+<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<PartText x="0" y="0" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 1) % 5)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 0, 1)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Group>
+<Group name="cifra_battito2_1" x="5" y="36" width="40" height="30" >
+<Group name="trema2_1" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
+<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
+<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<PartText x="0" y="0" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 4) % 10)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 1, 2)"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Group>
+<PartImage x="6" y="62" width="38" height="38" >
+<Image resource="batt_base"/>
+</PartImage>
+<Group name="massa2" x="6" y="62" width="38" height="38" >
+<Transform target="y" value="62 - 7.99 * (([MILLISECOND] / 1000) &lt; 0.9 ? clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1) * clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1) * (3 - 2 * clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1)) : 1 - ((([MILLISECOND] / 1000) - 0.9) / 0.1) * ((([MILLISECOND] / 1000) - 0.9) / 0.1))"/>
+<PartImage x="0" y="0" width="38" height="38" >
+<Image resource="batt_massa"/>
+</PartImage>
+</Group>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 0 &amp;&amp; [MILLISECOND] &lt; 90 ? 255 : 0"/>
+<Image resource="batt_onda_0"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 90 &amp;&amp; [MILLISECOND] &lt; 180 ? 255 : 0"/>
+<Image resource="batt_onda_1"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 180 &amp;&amp; [MILLISECOND] &lt; 270 ? 255 : 0"/>
+<Image resource="batt_onda_2"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 270 &amp;&amp; [MILLISECOND] &lt; 360 ? 255 : 0"/>
+<Image resource="batt_onda_3"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 360 &amp;&amp; [MILLISECOND] &lt; 450 ? 255 : 0"/>
+<Image resource="batt_onda_4"/>
+</PartImage>
+<PartAnimatedImage x="6" y="62" width="38" height="38" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_battitore" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="16" y="19" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_050_c" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="16" y="42" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Compare>
+<Default>
+<Group name="hr0" x="0" y="0" width="50" height="150" >
+<Group name="cifra_battito0_0" x="5" y="13" width="40" height="30" >
+<Group name="trema0_0" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
+<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
+<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<PartText x="0" y="0" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 1) % 5)) : &quot;-&quot;"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Group>
+<Group name="cifra_battito0_1" x="5" y="36" width="40" height="30" >
+<Group name="trema0_1" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
+<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
+<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
+<PartText x="0" y="0" width="40" height="30">
+<Text align="CENTER" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="22.82" color="#fff5923e">
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 4) % 10)) : &quot;-&quot;"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Group>
+<PartImage x="6" y="62" width="38" height="38" >
+<Image resource="batt_base"/>
+</PartImage>
+<Group name="massa0" x="6" y="62" width="38" height="38" >
+<Transform target="y" value="62 - 7.99 * (([MILLISECOND] / 1000) &lt; 0.9 ? clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1) * clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1) * (3 - 2 * clamp((([MILLISECOND] / 1000) - 0.45) / 0.25, 0, 1)) : 1 - ((([MILLISECOND] / 1000) - 0.9) / 0.1) * ((([MILLISECOND] / 1000) - 0.9) / 0.1))"/>
+<PartImage x="0" y="0" width="38" height="38" >
+<Image resource="batt_massa"/>
+</PartImage>
+</Group>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 0 &amp;&amp; [MILLISECOND] &lt; 90 ? 255 : 0"/>
+<Image resource="batt_onda_0"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 90 &amp;&amp; [MILLISECOND] &lt; 180 ? 255 : 0"/>
+<Image resource="batt_onda_1"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 180 &amp;&amp; [MILLISECOND] &lt; 270 ? 255 : 0"/>
+<Image resource="batt_onda_2"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 270 &amp;&amp; [MILLISECOND] &lt; 360 ? 255 : 0"/>
+<Image resource="batt_onda_3"/>
+</PartImage>
+<PartImage x="6" y="62" width="38" height="38" >
+<Transform target="alpha" value="[MILLISECOND] >= 360 &amp;&amp; [MILLISECOND] &lt; 450 ? 255 : 0"/>
+<Image resource="batt_onda_4"/>
+</PartImage>
+<PartAnimatedImage x="6" y="62" width="38" height="38" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_battitore" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="16" y="19" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_050_c" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="16" y="42" width="18" height="18" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+</Default>
+</Condition>
+</Group>
+<Condition>
+<Expressions>
+<Expression name="c0">(([HOUR_TENS_DIGIT] == 0 ? 102 : ([HOUR_TENS_DIGIT] == 1 ? 32 : ([HOUR_TENS_DIGIT] == 2 ? 71 : ([HOUR_TENS_DIGIT] == 3 ? 64 : ([HOUR_TENS_DIGIT] == 4 ? 71 : ([HOUR_TENS_DIGIT] == 5 ? 64 : ([HOUR_TENS_DIGIT] == 6 ? 75 : ([HOUR_TENS_DIGIT] == 7 ? 86 : ([HOUR_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([HOUR_UNITS_DIGIT] == 0 ? 102 : ([HOUR_UNITS_DIGIT] == 1 ? 32 : ([HOUR_UNITS_DIGIT] == 2 ? 71 : ([HOUR_UNITS_DIGIT] == 3 ? 64 : ([HOUR_UNITS_DIGIT] == 4 ? 71 : ([HOUR_UNITS_DIGIT] == 5 ? 64 : ([HOUR_UNITS_DIGIT] == 6 ? 75 : ([HOUR_UNITS_DIGIT] == 7 ? 86 : ([HOUR_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) &lt;= 141</Expression>
+<Expression name="c1">(([HOUR_TENS_DIGIT] == 0 ? 102 : ([HOUR_TENS_DIGIT] == 1 ? 32 : ([HOUR_TENS_DIGIT] == 2 ? 71 : ([HOUR_TENS_DIGIT] == 3 ? 64 : ([HOUR_TENS_DIGIT] == 4 ? 71 : ([HOUR_TENS_DIGIT] == 5 ? 64 : ([HOUR_TENS_DIGIT] == 6 ? 75 : ([HOUR_TENS_DIGIT] == 7 ? 86 : ([HOUR_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([HOUR_UNITS_DIGIT] == 0 ? 102 : ([HOUR_UNITS_DIGIT] == 1 ? 32 : ([HOUR_UNITS_DIGIT] == 2 ? 71 : ([HOUR_UNITS_DIGIT] == 3 ? 64 : ([HOUR_UNITS_DIGIT] == 4 ? 71 : ([HOUR_UNITS_DIGIT] == 5 ? 64 : ([HOUR_UNITS_DIGIT] == 6 ? 75 : ([HOUR_UNITS_DIGIT] == 7 ? 86 : ([HOUR_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) &lt;= 177</Expression>
+</Expressions>
+<Compare expression="c0">
+<PartAnimatedImage x="48" y="78" width="214" height="106" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_ore_s" format="WEBP"/>
+</PartAnimatedImage>
+</Compare>
+<Compare expression="c1">
+<PartAnimatedImage x="48" y="78" width="214" height="106" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_ore_m" format="WEBP"/>
+</PartAnimatedImage>
+</Compare>
+<Default>
+<PartAnimatedImage x="48" y="78" width="214" height="106" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_ore_l" format="WEBP"/>
+</PartAnimatedImage>
+</Default>
+</Condition>
+<PartAnimatedImage x="91" y="220" width="204" height="98" >
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="velo_minuti" format="WEBP"/>
+</PartAnimatedImage>
+</Group>
+<Group name="riposo" x="0" y="0" width="396" height="396" alpha="0">
+<Variant mode="AMBIENT" target="alpha" value="255"/>
+<PartImage x="0" y="0" width="396" height="396" >
+<Image resource="riposo"/>
+</PartImage>
+<PartText x="53" y="67" width="230" height="126">
+<Text align="START" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="121.69" color="#ffb8ad9c">
+<Template>%s<Parameter expression="[HOUR_0_23_Z]"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+<PartText x="90" y="206" width="230" height="126">
+<Text align="START" ellipsis="FALSE" maxLines="1">
+<Font family="cifre" size="121.69" color="#ffb0692d">
+<Template>%s<Parameter expression="[MINUTE_Z]"/>
+</Template>
+</Font>
+</Text>
+</PartText>
+</Group>
+</Scene>
+</WatchFace>
