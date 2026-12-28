@@ -474,8 +474,8 @@
 </PartImage>
 <Condition>
 <Expressions>
-<Expression name="c0">[HEART_RATE] >= 100</Expression>
-<Expression name="c1">[HEART_RATE] >= 10</Expression>
+<Expression name="c0">round(clamp([HEART_RATE], 0, 240)) >= 100</Expression>
+<Expression name="c1">round(clamp([HEART_RATE], 0, 240)) >= 10</Expression>
 </Expressions>
 <Compare expression="c0">
 <Group name="hr3" x="0" y="0" width="50" height="150" >
@@ -487,7 +487,7 @@
 <PartText x="0" y="0" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 0, 1)"/>
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 0, 1)"/>
 </Template>
 </Font>
 </Text>
@@ -502,7 +502,7 @@
 <PartText x="0" y="0" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 4) % 5)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 1, 2)"/>
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 4) % 5)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 1, 2)"/>
 </Template>
 </Font>
 </Text>
@@ -517,7 +517,7 @@
 <PartText x="0" y="0" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 7) % 10)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 2, 3)"/>
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 7) % 10)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 2, 3)"/>
 </Template>
 </Font>
 </Text>
@@ -581,7 +581,7 @@
 <PartText x="0" y="0" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 1) % 5)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 0, 1)"/>
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 1) % 5)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 0, 1)"/>
 </Template>
 </Font>
 </Text>
@@ -596,7 +596,7 @@
 <PartText x="0" y="0" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 4) % 10)) : subText(numberFormat(&quot;0&quot;, round([HEART_RATE])), 1, 2)"/>
+<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 4) % 10)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 1, 2)"/>
 </Template>
 </Font>
 </Text>

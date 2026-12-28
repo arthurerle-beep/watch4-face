@@ -26,7 +26,8 @@ def group(name,body,x=0,y=0,w=396,h=396,extra='',attr=''): return f'<Group name=
 wid=lambda d:'('+''.join(f'{d} == {i} ? {WID[str(i)]} : (' for i in range(9))+f'{WID["9"]}'+')'*9+')'
 
 def main():
-    s='numberFormat("0", clamp([STEP_COUNT], 0, 99999))'; h='numberFormat("0", round([HEART_RATE]))'; b='numberFormat("0", [BATTERY_PERCENT])'
+    s='numberFormat("0", clamp([STEP_COUNT], 0, 99999))'; HR='clamp([HEART_RATE], 0, 240)'; h=f'numberFormat("0", round({HR}))';   # clamp converte anche il testo in numero
+    b='numberFormat("0", [BATTERY_PERCENT])'
     # --- passi: da 1 a 5 cifre, icona sotto
     def steps(n):
         st=ST if n<5 else 104.8/n; y=''.join(small(f'subText({s}, {i}, {i+1})',X1,TOP+i*st) for i in range(n))
@@ -55,7 +56,7 @@ def main():
         return y+anim('velo_battitore',6,by,38,38)+''.join(anim(f'rullo_{round((i+1)/n*100):03d}_{"cab"[i%3]}',16,P(TOP+i*ST+DH/2)-P(TOP)+20-9,18,18) for i in range(n))
     dash=''.join(text('"-"',5,P(TOP+i*ST+DH/2)-P(TOP)+5,40,30,DH*K/.7,ARAN) for i in range(2))
     hx_=f'{(MX+TR*BIG/100+16.3+DH*.51)*K-25:.2f} + ({wid("[MINUTE_TENS_DIGIT]")} + {wid("[MINUTE_UNITS_DIGIT]")}) * {BIG/100*K:.4f}'
-    hr=group('battito',img('ombra_battito',0,0,50,120)+cond([('[HEART_RATE] >= 100','%3%'),('[HEART_RATE] >= 10','%2%')],'%0%').replace('%3%',group('hr3',heart(3),0,0,50,150)).replace('%2%',group('hr2',heart(2),0,0,50,150)).replace('%0%',group('hr0',heart(2).replace(esc(f'subText({h}, 0, 1)'),esc('"-"')).replace(esc(f'subText({h}, 1, 2)'),esc('"-"')).replace('2_','0_').replace('massa2','massa0'),0,0,50,150)),0,P(TOP)-20,50,150,tr('x',esc(hx_)))
+    hr=group('battito',img('ombra_battito',0,0,50,120)+cond([(f'round({HR}) >= 100','%3%'),(f'round({HR}) >= 10','%2%')],'%0%').replace('%3%',group('hr3',heart(3),0,0,50,150)).replace('%2%',group('hr2',heart(2),0,0,50,150)).replace('%0%',group('hr0',heart(2).replace(esc(f'subText({h}, 0, 1)'),esc('"-"')).replace(esc(f'subText({h}, 1, 2)'),esc('"-"')).replace('2_','0_').replace('massa2','massa0'),0,0,50,150)),0,P(TOP)-20,50,150,tr('x',esc(hx_)))
     # --- pianeta dei secondi, con il bordo sempre rivolto al sole
     th='([SECOND_MILLISECOND] * 6)'; rd=f'({th} * 0.0174532925)'; dx=f'(103 - 203 * sin({rd}))'; dy=f'(203 * cos({rd}))'
     ang=esc(f'atan({dy} / {dx}) * 57.29578 + ({dx} < 0 ? 180 : 0) - {th}')
@@ -66,7 +67,7 @@ def main():
     hw=f'({wid("[HOUR_TENS_DIGIT]")} + {wid("[HOUR_UNITS_DIGIT]")})'; mr=esc(f'{(MX+TR*BIG/100+8)*K+14-150:.2f} + ({wid("[MINUTE_TENS_DIGIT]")} + {wid("[MINUTE_UNITS_DIGIT]")}) * {BIG/100*K:.4f}')
     veli=cond([(f'{hw} <= {int((216-66)/.968)-TR}',anim('velo_ore_s',48,78,214,106)),(f'{hw} <= {int((250-66)/.968)-TR}',anim('velo_ore_m',48,78,214,106))],anim('velo_ore_l',48,78,214,106))
     # con PROVA=1 si usano valori finti e si mostrano i valori grezzi (solo per il collaudo)
-    dbg=os.environ.get('PROVA'); spia=[f'<PartText x="110" y="{20+i*17}" width="180" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="13" color="#ffffffff"><Template>%s<Parameter expression="{esc(e)}"/></Template></Font></Text></PartText>' for i,e in enumerate(['[HEART_RATE]','[HEART_RATE] >= 10 ? "SI" : "NO"','numberFormat("0", round([HEART_RATE]))','[STEP_COUNT]'])] if dbg=='spia' else []
+    dbg=os.environ.get('PROVA'); spia=[f'<PartText x="110" y="{20+i*17}" width="180" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="13" color="#ffffffff"><Template>%s<Parameter expression="{esc(e)}"/></Template></Font></Text></PartText>' for i,e in enumerate(['[HEART_RATE]','numberFormat("0", round(clamp([HEART_RATE], 0, 240)))','textLength([HEART_RATE])','[STEP_COUNT]'])] if dbg=='spia' else []
     vivo=''.join([img('sfondo',0,0,396,396),anim('intro_cielo',0,0,396,199),anim('intro_deserto',0,199,396,197),
         img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), pl, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-4,P(TOP)-6,204,98),
         cond([('[STEP_COUNT] >= 10000',steps(5)),('[STEP_COUNT] >= 1000',steps(4)),('[STEP_COUNT] >= 100',steps(3)),('[STEP_COUNT] >= 10',steps(2))],steps(1)),
@@ -80,6 +81,6 @@ def main():
 {group('riposo',riposo,extra='<Variant mode="AMBIENT" target="alpha" value="255"/>',attr='alpha="0"')}
 </Scene></WatchFace>'''
     if dbg=='finti':
-        for k_,v_ in {'[STEP_COUNT]':'10890','[BATTERY_PERCENT]':'84','[HEART_RATE]':'128'}.items(): xml=xml.replace(k_,v_)
+        for k_,v_ in {'[STEP_COUNT]':'10890','[BATTERY_PERCENT]':'84','[HEART_RATE]':'"128"'}.items(): xml=xml.replace(k_,esc(v_))
     open(f'{RES}/raw/watchface.xml','w').write(xml.replace('><','>\n<'))
 if __name__=='__main__': main()
