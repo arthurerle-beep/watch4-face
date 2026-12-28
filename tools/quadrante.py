@@ -64,9 +64,9 @@ def main():
     # con PROVA=1 si usano valori finti e si mostrano i valori grezzi (solo per il collaudo)
     dbg=os.environ.get('PROVA'); spia=[f'<PartText x="110" y="{20+i*17}" width="180" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="13" color="#ffffffff"><Template>%s<Parameter expression="{esc(e)}"/></Template></Font></Text></PartText>' for i,e in enumerate(['[HEART_RATE]','numberFormat("0", round(clamp([HEART_RATE], 0, 240)))','[HEART_RATE] != null ? [HEART_RATE] : "nullo"','[HEART_RATE_Z]','[STEP_COUNT]','[STEP_PERCENT]'])] if dbg=='spia' else []
     vivo=''.join([img('sfondo',0,0,396,396),anim('intro_cielo',0,0,396,199),anim('intro_deserto',0,199,396,197),
-        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), ombra, pl, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-9,P(TOP)-6,212,98),
+        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), ombra, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-9,P(TOP)-6,212,98),
         cond([('[STEP_COUNT] >= 10000',steps(5)),('[STEP_COUNT] >= 1000',steps(4)),('[STEP_COUNT] >= 100',steps(3)),('[STEP_COUNT] >= 10',steps(2))],steps(1)),
-        cond([('[BATTERY_PERCENT] >= 100',batt(3)),('[BATTERY_PERCENT] >= 10',batt(2))],batt(1)), hr, *spia])
+        cond([('[BATTERY_PERCENT] >= 100',batt(3)),('[BATTERY_PERCENT] >= 10',batt(2))],batt(1)), hr, pl, *spia])   # il pianeta dei secondi passa sopra a tutto
     riposo=img('riposo',0,0,396,396)+ore('b8ad9c')+minu('b0692d')
     xml=f'''<?xml version="1.0" encoding="utf-8"?>
 <!-- File generato da tools/quadrante.py: modificare lo script, non questo file. -->

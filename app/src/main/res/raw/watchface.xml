@@ -27,18 +27,6 @@
 <Image resource="ombra_battito"/>
 </PartImage>
 </Group>
-<Group name="orbita" x="0" y="0" width="396" height="396" pivotX="0.5" pivotY="0.5">
-<Transform target="angle" value="([SECOND_MILLISECOND] * 6)"/>
-<PartImage x="180" y="2" width="35" height="35" pivotX="0.5" pivotY="0.5">
-<Transform target="angle" value="atan((203 * cos((([SECOND_MILLISECOND] * 6) * 0.0174532925))) / (103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925)))) * 57.29578 + ((103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925))) &lt; 0 ? 180 : 0) - ([SECOND_MILLISECOND] * 6)"/>
-<Image resource="pianeta"/>
-</PartImage>
-<PartAnimatedImage x="180" y="2" width="35" height="35" pivotX="0.5" pivotY="0.5">
-<Transform target="angle" value="atan((203 * cos((([SECOND_MILLISECOND] * 6) * 0.0174532925))) / (103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925)))) * 57.29578 + ((103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925))) &lt; 0 ? 180 : 0) - ([SECOND_MILLISECOND] * 6)"/>
-<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="pianeta_intro" format="WEBP"/>
-</PartAnimatedImage>
-</Group>
 <PartText x="53" y="67" width="230" height="126">
 <Text align="START" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="121.69" color="#fffff0d8">
@@ -726,6 +714,18 @@
 </Group>
 </Default>
 </Condition>
+</Group>
+<Group name="orbita" x="0" y="0" width="396" height="396" pivotX="0.5" pivotY="0.5">
+<Transform target="angle" value="([SECOND_MILLISECOND] * 6)"/>
+<PartImage x="180" y="2" width="35" height="35" pivotX="0.5" pivotY="0.5">
+<Transform target="angle" value="atan((203 * cos((([SECOND_MILLISECOND] * 6) * 0.0174532925))) / (103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925)))) * 57.29578 + ((103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925))) &lt; 0 ? 180 : 0) - ([SECOND_MILLISECOND] * 6)"/>
+<Image resource="pianeta"/>
+</PartImage>
+<PartAnimatedImage x="180" y="2" width="35" height="35" pivotX="0.5" pivotY="0.5">
+<Transform target="angle" value="atan((203 * cos((([SECOND_MILLISECOND] * 6) * 0.0174532925))) / (103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925)))) * 57.29578 + ((103 - 203 * sin((([SECOND_MILLISECOND] * 6) * 0.0174532925))) &lt; 0 ? 180 : 0) - ([SECOND_MILLISECOND] * 6)"/>
+<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
+<AnimatedImage resource="pianeta_intro" format="WEBP"/>
+</PartAnimatedImage>
 </Group>
 </Group>
 <Group name="riposo" x="0" y="0" width="396" height="396" alpha="0">

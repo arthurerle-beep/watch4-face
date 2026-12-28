@@ -120,7 +120,8 @@ class Scene:
         v=min(1,p/.5); u=min(1,.13*(1-v)+v*(.75+.25*v)); o=.34+.66*v**1.4; L=s.sun(u,o) if v<1 else s.L
         im=s.sky*ease(p,.35,.65)*(1-s.disc)+L*(1-.6*s.disc*np.clip((D1-SR-1)/5,0,1)[...,None])
         v2=min(1,max(0,(p-.05)/.5))
-        if v2>0: im=im+s.second(v2)+(s.fill+s.aura)*v2*v2*(3-2*v2)
+        if v2>0: im=im+s.second(v2)
+        im=im+(s.fill+s.aura)*ease(p,.35,.65)                             # il colore arriva insieme a quello del sole
         im=im+s.lines*np.clip((HY+ease(p,.45,.85)*310-yy)/85,0,1)[...,None]
         return np.clip(im,0,1)*np.clip((225-RC)*K+.5,0,1)[...,None]
 rgb8=lambda im:Image.fromarray((im*255+.5).astype(np.uint8),'RGB')
