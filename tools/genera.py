@@ -201,12 +201,11 @@ def main():
     webp('intro_deserto',[rgb8(s.at(i/fps/TOT)[H:]) for i in range(int(.85*TOT*fps)+1)],50)
     # pianeta dei secondi: disco nero con bordo acceso verso destra (il quadrante lo orienta verso il sole)
     n=35; g=(np.mgrid[0:n,0:n].astype(np.float32)+.5-n/2)/K; dy,dx=g; r=np.hypot(dx,dy); R=18.7; ang=np.arctan2(dy,dx); disc=np.clip((R-r)*K+.5,0,1)[...,None]
-    full=np.clip(1-np.abs(r-(R-.935))/1.7,0,1)*np.clip(np.cos(ang)*6,0,1)
-    def ball(v):
+    def ball(v,largo=1.3):                                                # largo: la copertura animata sborda di un pixel, senno' ruotando lascia passare il bordo
         w=np.clip((v*1.4-np.clip(ang/PI+.5,0,1))/.4,0,1); w=w*w*(3-2*w); f=np.clip(np.cos(ang),0,1)**1.1
         rim=np.clip(1-np.abs(r-(R-.935))/1.7,0,1)*f*w*(.25+.75*v) if v>0 else 0*r
-        return rgba(rim[...,None]*(RIM*.75+.25)*.95,np.maximum(disc,full[...,None]))   # copre sempre anche il bordo fisso sottostante
-    ball(1).save(f'{DRW}/pianeta.png'); webp('pianeta_intro',[ball(ease(i/20,3.25,5)) for i in range(101)],50)
+        return rgba(rim[...,None]*(RIM*.75+.25)*.95,np.clip((R+largo-r)*K+.5,0,1)[...,None])
+    ball(1,0).save(f'{DRW}/pianeta.png'); webp('pianeta_intro',[ball(ease(i/20,3.25,5)) for i in range(101)],50)
     # icone
     ic=lambda name,w,h,fn:png(name,*layer(fn,w,h))
     a=lambda v:v/K/2
