@@ -50,7 +50,8 @@ def main():
         for w in range(5): y+=img(f'batt_onda_{w}',6,by,38,38,tr('alpha',esc(f'[MILLISECOND] >= {w*90} && [MILLISECOND] < {w*90+90} ? 255 : 0')))
         return y+anim('velo_battitore',6,by,38,38)+''.join(anim(f'rullob_{round((i+1)/n*100):03d}_{"cab"[i%3]}',10,P(TOP+i*ST+DH/2)-P(TOP)+20-12,30,23) for i in range(n))
     hx_=f'{(MX+TR*BIG/100+16.3+DH*.51)*K-25:.2f} + ({wid("[MINUTE_TENS_DIGIT]")} + {wid("[MINUTE_UNITS_DIGIT]")}) * {BIG/100*K:.4f}'
-    hr=group('battito',img('ombra_battito',0,0,50,120)+cond([(f'round({HR}) >= 100','%3%'),(f'round({HR}) >= 10','%2%')],'%0%').replace('%3%',group('hr3',heart(3),0,0,50,150)).replace('%2%',group('hr2',heart(2),0,0,50,150)).replace('%0%',group('hr0',heart(2,False).replace('massa2','massa0'),0,0,50,150)),0,P(TOP)-20,50,150,tr('x',esc(hx_)))
+    ombra=group('ombra',img('ombra_battito',0,0,50,120),0,P(TOP)-20,50,150,tr('x',esc(hx_)))
+    hr=group('battito',cond([(f'round({HR}) >= 100','%3%'),(f'round({HR}) >= 10','%2%')],'%0%').replace('%3%',group('hr3',heart(3),0,0,50,150)).replace('%2%',group('hr2',heart(2),0,0,50,150)).replace('%0%',group('hr0',heart(2,False).replace('massa2','massa0'),0,0,50,150)),0,P(TOP)-20,50,150,tr('x',esc(hx_)))
     # --- pianeta dei secondi, con il bordo sempre rivolto al sole
     th='([SECOND_MILLISECOND] * 6)'; rd=f'({th} * 0.0174532925)'; dx=f'(103 - 203 * sin({rd}))'; dy=f'(203 * cos({rd}))'
     ang=esc(f'atan({dy} / {dx}) * 57.29578 + ({dx} < 0 ? 180 : 0) - {th}')
@@ -61,9 +62,9 @@ def main():
     hw=f'({wid("[HOUR_TENS_DIGIT]")} + {wid("[HOUR_UNITS_DIGIT]")})'; mr=esc(f'{(MX+TR*BIG/100+8)*K+14-150:.2f} + ({wid("[MINUTE_TENS_DIGIT]")} + {wid("[MINUTE_UNITS_DIGIT]")}) * {BIG/100*K:.4f}')
     veli=cond([(f'{hw} <= {int((216-66)/.968)-TR}',anim('velo_ore_s',48,78,214,106)),(f'{hw} <= {int((250-66)/.968)-TR}',anim('velo_ore_m',48,78,214,106))],anim('velo_ore_l',48,78,214,106))
     # con PROVA=1 si usano valori finti e si mostrano i valori grezzi (solo per il collaudo)
-    dbg=os.environ.get('PROVA'); spia=[f'<PartText x="110" y="{20+i*17}" width="180" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="13" color="#ffffffff"><Template>%s<Parameter expression="{esc(e)}"/></Template></Font></Text></PartText>' for i,e in enumerate(['[HEART_RATE]','numberFormat("0", round(clamp([HEART_RATE], 0, 240)))','textLength([HEART_RATE])','[STEP_COUNT]'])] if dbg=='spia' else []
+    dbg=os.environ.get('PROVA'); spia=[f'<PartText x="110" y="{20+i*17}" width="180" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="13" color="#ffffffff"><Template>%s<Parameter expression="{esc(e)}"/></Template></Font></Text></PartText>' for i,e in enumerate(['[HEART_RATE]','numberFormat("0", round(clamp([HEART_RATE], 0, 240)))','[HEART_RATE] != null ? [HEART_RATE] : "nullo"','[HEART_RATE_Z]','[STEP_COUNT]','[STEP_PERCENT]'])] if dbg=='spia' else []
     vivo=''.join([img('sfondo',0,0,396,396),anim('intro_cielo',0,0,396,199),anim('intro_deserto',0,199,396,197),
-        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), pl, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-9,P(TOP)-6,212,98),
+        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), ombra, pl, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-9,P(TOP)-6,212,98),
         cond([('[STEP_COUNT] >= 10000',steps(5)),('[STEP_COUNT] >= 1000',steps(4)),('[STEP_COUNT] >= 100',steps(3)),('[STEP_COUNT] >= 10',steps(2))],steps(1)),
         cond([('[BATTERY_PERCENT] >= 100',batt(3)),('[BATTERY_PERCENT] >= 10',batt(2))],batt(1)), hr, *spia])
     riposo=img('riposo',0,0,396,396)+ore('b8ad9c')+minu('b0692d')

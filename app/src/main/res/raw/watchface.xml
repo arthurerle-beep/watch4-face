@@ -21,6 +21,12 @@
 <Transform target="x" value="-22.85 + (([MINUTE_TENS_DIGIT] == 0 ? 102 : ([MINUTE_TENS_DIGIT] == 1 ? 32 : ([MINUTE_TENS_DIGIT] == 2 ? 71 : ([MINUTE_TENS_DIGIT] == 3 ? 64 : ([MINUTE_TENS_DIGIT] == 4 ? 71 : ([MINUTE_TENS_DIGIT] == 5 ? 64 : ([MINUTE_TENS_DIGIT] == 6 ? 75 : ([MINUTE_TENS_DIGIT] == 7 ? 86 : ([MINUTE_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([MINUTE_UNITS_DIGIT] == 0 ? 102 : ([MINUTE_UNITS_DIGIT] == 1 ? 32 : ([MINUTE_UNITS_DIGIT] == 2 ? 71 : ([MINUTE_UNITS_DIGIT] == 3 ? 64 : ([MINUTE_UNITS_DIGIT] == 4 ? 71 : ([MINUTE_UNITS_DIGIT] == 5 ? 64 : ([MINUTE_UNITS_DIGIT] == 6 ? 75 : ([MINUTE_UNITS_DIGIT] == 7 ? 86 : ([MINUTE_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) * 0.8518"/>
 <Image resource="ombra_minuti"/>
 </PartImage>
+<Group name="ombra" x="0" y="206" width="50" height="150" >
+<Transform target="x" value="103.60 + (([MINUTE_TENS_DIGIT] == 0 ? 102 : ([MINUTE_TENS_DIGIT] == 1 ? 32 : ([MINUTE_TENS_DIGIT] == 2 ? 71 : ([MINUTE_TENS_DIGIT] == 3 ? 64 : ([MINUTE_TENS_DIGIT] == 4 ? 71 : ([MINUTE_TENS_DIGIT] == 5 ? 64 : ([MINUTE_TENS_DIGIT] == 6 ? 75 : ([MINUTE_TENS_DIGIT] == 7 ? 86 : ([MINUTE_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([MINUTE_UNITS_DIGIT] == 0 ? 102 : ([MINUTE_UNITS_DIGIT] == 1 ? 32 : ([MINUTE_UNITS_DIGIT] == 2 ? 71 : ([MINUTE_UNITS_DIGIT] == 3 ? 64 : ([MINUTE_UNITS_DIGIT] == 4 ? 71 : ([MINUTE_UNITS_DIGIT] == 5 ? 64 : ([MINUTE_UNITS_DIGIT] == 6 ? 75 : ([MINUTE_UNITS_DIGIT] == 7 ? 86 : ([MINUTE_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) * 0.8518"/>
+<PartImage x="0" y="0" width="50" height="120" >
+<Image resource="ombra_battito"/>
+</PartImage>
+</Group>
 <Group name="orbita" x="0" y="0" width="396" height="396" pivotX="0.5" pivotY="0.5">
 <Transform target="angle" value="([SECOND_MILLISECOND] * 6)"/>
 <PartImage x="180" y="2" width="35" height="35" pivotX="0.5" pivotY="0.5">
@@ -469,9 +475,6 @@
 </Condition>
 <Group name="battito" x="0" y="206" width="50" height="150" >
 <Transform target="x" value="103.60 + (([MINUTE_TENS_DIGIT] == 0 ? 102 : ([MINUTE_TENS_DIGIT] == 1 ? 32 : ([MINUTE_TENS_DIGIT] == 2 ? 71 : ([MINUTE_TENS_DIGIT] == 3 ? 64 : ([MINUTE_TENS_DIGIT] == 4 ? 71 : ([MINUTE_TENS_DIGIT] == 5 ? 64 : ([MINUTE_TENS_DIGIT] == 6 ? 75 : ([MINUTE_TENS_DIGIT] == 7 ? 86 : ([MINUTE_TENS_DIGIT] == 8 ? 75 : (75)))))))))) + ([MINUTE_UNITS_DIGIT] == 0 ? 102 : ([MINUTE_UNITS_DIGIT] == 1 ? 32 : ([MINUTE_UNITS_DIGIT] == 2 ? 71 : ([MINUTE_UNITS_DIGIT] == 3 ? 64 : ([MINUTE_UNITS_DIGIT] == 4 ? 71 : ([MINUTE_UNITS_DIGIT] == 5 ? 64 : ([MINUTE_UNITS_DIGIT] == 6 ? 75 : ([MINUTE_UNITS_DIGIT] == 7 ? 86 : ([MINUTE_UNITS_DIGIT] == 8 ? 75 : (75))))))))))) * 0.8518"/>
-<PartImage x="0" y="0" width="50" height="120" >
-<Image resource="ombra_battito"/>
-</PartImage>
 <Condition>
 <Expressions>
 <Expression name="c0">round(clamp([HEART_RATE], 0, 240)) >= 100</Expression>
