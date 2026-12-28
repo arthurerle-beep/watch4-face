@@ -1,0 +1,900 @@
+12-28 13:00:59.299  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:00:59.299  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:00:59.299  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:00.021  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:00.021  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:00.022  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:00.365  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:01.023  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:01.024  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:01.025  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:01.365  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:01.365  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:01.366  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:01.882  3235  3235 I DWF:WatchFaceRenderer: State changed visible [ true ] ambient [ true ] isHeadless [ false ]
+12-28 13:01:01.883  3235  3235 I DWF:WatchFaceTimer: stopTimer
+12-28 13:01:01.883  3235  3235 I DWF:WatchFaceViewer: [224212917] resume
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [78550018] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [91614798] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [239509850] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [121469222] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [192414130] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [140543742] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [96081162] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [40662998] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [34618210] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [121285550] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [109696186] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [242254470] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [264388882] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [50289758] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [107012202] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [10787126] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [77140674] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [23697678] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [195704858] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [186891238] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [157266034] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [217342398] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [227597258] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [214493846] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [262216226] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [81442414] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [67095418] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [19866950] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [27807698] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [219649822] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [128059178] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [11627510] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [41963906] onStop
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.883  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.883  3235  3235 I DWF:AnimationController: [241566670] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [31624922] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [6995622] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [234102578] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [104922238] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [216818314] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [37100886] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [143571170] onStop
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :false->true
+12-28 13:01:01.884  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:01.884  3235  3235 I DWF:AnimationController: [115573038] onStop
+12-28 13:01:01.884  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:0, now:29974381]
+12-28 13:01:01.884  3235  3235 I DWF:DataManager: flush pending changes
+12-28 13:01:01.899  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.032  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.049  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.115  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.182  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.249  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.315  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.382  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.449  3235  3235 I DWF:WatchFaceRenderer: Update Ambient [Prev:29974381, now:29974381]
+12-28 13:01:02.485  3235  3235 I DWF:WatchFaceRenderer: ambientTransition is finished
+12-28 13:01:06.909  3235  3235 I DWF:WatchFaceRenderer: State changed visible [ true ] ambient [ false ] isHeadless [ false ]
+12-28 13:01:06.909  3235  3235 I DWF:WatchFaceTimer: startTimer
+12-28 13:01:06.909  3235  3235 I DWF:WatchFaceTimer: stopTimer
+12-28 13:01:06.909  3235  3235 I DWF:DataManager: flush pending changes
+12-28 13:01:06.910  3235  3235 I DWF:WatchFaceViewer: [224212917] resume
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: [78550018] onPlay : 0
+12-28 13:01:06.910  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: [91614798] onPlay : 0
+12-28 13:01:06.910  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: [239509850] onPlay : 0
+12-28 13:01:06.910  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.910  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.910  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.910  3235  3235 I DWF:AnimationController: [121469222] onPlay : 0
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [192414130] onPlay : 0
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [140543742] onStop
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [96081162] onPlay : 0
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [40662998] onPlay : 0
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [34618210] onPlay : 0
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [121285550] onPlay : 0
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [109696186] onPlay : 0
+12-28 13:01:06.911  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.911  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.911  3235  3235 I DWF:AnimationController: [242254470] onPlay : 0
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: [264388882] onPlay : 0
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: [50289758] onPlay : 0
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: [107012202] onPlay : 0
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: [10787126] onPlay : 0
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: [77140674] onPlay : 0
+12-28 13:01:06.912  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.912  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.912  3235  3235 I DWF:AnimationController: [23697678] onPlay : 0
+12-28 13:01:06.913  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: [195704858] onPlay : 0
+12-28 13:01:06.913  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: [186891238] onPlay : 0
+12-28 13:01:06.913  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: [157266034] onPlay : 0
+12-28 13:01:06.913  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.913  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.913  3235  3235 I DWF:AnimationController: [217342398] onPlay : 0
+12-28 13:01:06.914  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.914  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: [227597258] onPlay : 0
+12-28 13:01:06.914  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: [214493846] onPlay : 0
+12-28 13:01:06.914  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: [262216226] onPlay : 0
+12-28 13:01:06.914  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.914  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.914  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.914  3235  3235 I DWF:AnimationController: [81442414] onPlay : 0
+12-28 13:01:06.915  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [67095418] onPlay : 0
+12-28 13:01:06.915  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [19866950] onPlay : 0
+12-28 13:01:06.915  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [27807698] onPlay : 0
+12-28 13:01:06.915  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [219649822] onPlay : 0
+12-28 13:01:06.915  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [128059178] onPlay : 0
+12-28 13:01:06.915  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [11627510] onPlay : 0
+12-28 13:01:06.915  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : false
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :false trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [41963906] onStop
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.915  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.915  3235  3235 I DWF:AnimationController: [241566670] onPlay : 0
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: [31624922] onPlay : 0
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: [6995622] onPlay : 0
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: [234102578] onPlay : 0
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_NEXT_SECOND] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onReady
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: [104922238] onPlay : 0
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: [216818314] onPlay : 0
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: [37100886] onPlay : 0
+12-28 13:01:06.916  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.916  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.916  3235  3235 I DWF:AnimationController: [143571170] onPlay : 0
+12-28 13:01:06.917  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:06.917  3235  3235 I DWF:PartVisibilityProvider: onAmbientStateChanged :true->false
+12-28 13:01:06.917  3235  3235 I DWF:PartVisibilityProvider: onVisibilityChanged : true
+12-28 13:01:06.917  3235  3235 I DWF:AnimationController: onVisibilityChanged :true trigger : [ON_VISIBLE] animationState : STOP
+12-28 13:01:06.917  3235  3235 I DWF:AnimationController: [115573038] onPlay : 0
+12-28 13:01:06.917  3235  3235 I DWF:EventTrigger: onVisible
+12-28 13:01:07.007  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:07.007  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:07.008  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:07.316  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:08.014  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:08.014  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:08.014  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:08.014  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:08.015  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:08.015  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:08.015  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:08.015  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:08.015  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:08.015  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:08.316  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:09.018  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:09.019  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:09.316  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:09.916  3235  3235 I DWF:AnimationController: [96081162] onStop
+12-28 13:01:09.916  3235  3235 I DWF:AnimationController: [109696186] onStop
+12-28 13:01:09.916  3235  3235 I DWF:AnimationController: [186891238] onStop
+12-28 13:01:10.019  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:10.020  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:10.182  3235  3235 I DWF:AnimationController: [143571170] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:10.316  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:10.449  3235  3235 I DWF:AnimationController: [234102578] onStop
+12-28 13:01:11.022  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:11.023  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [78550018] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [91614798] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [239509850] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [121469222] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [192414130] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [40662998] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [34618210] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [121285550] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [242254470] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [264388882] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [50289758] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [107012202] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [10787126] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [77140674] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [23697678] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [157266034] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [217342398] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [227597258] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [214493846] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [262216226] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [81442414] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [67095418] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [19866950] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [27807698] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [219649822] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [128059178] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [11627510] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [241566670] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [31624922] onStop
+12-28 13:01:11.182  3235  3235 I DWF:AnimationController: [6995622] onStop
+12-28 13:01:11.183  3235  3235 I DWF:AnimationController: [104922238] onStop
+12-28 13:01:11.183  3235  3235 I DWF:AnimationController: [216818314] onStop
+12-28 13:01:11.183  3235  3235 I DWF:AnimationController: [37100886] onStop
+12-28 13:01:11.183  3235  3235 I DWF:AnimationController: [115573038] onStop
+12-28 13:01:11.315  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:11.315  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:11.315  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:11.315  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:11.316  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:11.316  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:11.316  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:11.316  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:11.316  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:11.316  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:11.915  3235  3235 I DWF:AnimationController: [195704858] onStop
+12-28 13:01:12.027  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:12.027  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:12.028  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:12.365  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:12.365  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:12.365  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:12.365  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:12.365  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:12.366  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:12.366  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:12.366  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:12.366  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:12.366  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:13.029  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:13.029  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:13.030  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:13.365  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:13.365  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:13.365  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:13.365  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:13.365  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:13.365  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:13.366  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:13.366  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:13.366  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:13.366  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:14.031  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:14.031  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:14.031  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:14.031  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:14.031  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:14.032  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:14.032  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:14.032  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:14.032  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:14.032  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:14.365  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:14.365  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:14.365  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:14.365  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:14.365  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:14.365  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:14.366  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:14.366  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:14.366  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:14.366  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:15.031  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:15.031  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:15.032  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:15.365  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:15.365  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:15.365  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:15.366  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:15.366  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:15.366  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:15.366  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:15.366  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:15.366  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:15.366  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:16.032  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:16.033  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:16.033  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:16.033  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:16.033  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:16.034  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:16.034  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:16.034  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:16.034  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:16.034  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:16.315  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:17.033  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:17.034  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:17.035  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:17.315  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:17.315  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:17.316  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:18.036  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:18.037  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:18.037  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:18.037  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:18.037  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:18.037  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:18.037  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:18.037  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:18.038  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:18.038  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:18.382  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:19.038  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:19.038  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:19.038  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:19.038  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:19.039  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:19.039  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:19.039  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:19.039  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:19.039  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:19.039  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:19.382  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:20.040  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:20.040  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:20.040  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:20.040  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:20.040  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:20.041  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:20.041  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:20.041  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:20.041  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:20.041  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:20.382  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:21.041  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:21.042  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:21.042  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:21.042  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:21.042  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:21.042  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:21.042  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:21.043  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:21.043  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:21.043  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:21.382  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:22.043  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:22.043  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:22.043  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:22.044  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:22.044  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:22.044  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:22.044  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:22.044  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:22.044  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:22.044  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [44568138] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [73450774] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [85728418] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [121856238] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [143171066] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [229810118] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [254341714] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [37740958] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [189036970] onStop
+12-28 13:01:22.382  3235  3235 I DWF:AnimationController: [71861878] onStop
+12-28 13:01:23.039   567  2836 D ActivityManager: sync unfroze 1639 com.google.android.wearable.watchface.rwf for 19
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [44568138] onPlay : 0
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [73450774] onPlay : 0
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [85728418] onPlay : 0
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [121856238] onPlay : 0
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [143171066] onPlay : 0
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [229810118] onPlay : 0
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [254341714] onPlay : 0
+12-28 13:01:23.044  3235  3235 I DWF:AnimationController: [37740958] onPlay : 0
+12-28 13:01:23.045  3235  3235 I DWF:AnimationController: [189036970] onPlay : 0
+12-28 13:01:23.045  3235  3235 I DWF:AnimationController: [71861878] onPlay : 0

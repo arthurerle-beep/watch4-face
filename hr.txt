@@ -1,0 +1,30 @@
+12-28 13:00:19.641  1098  2093 W gle.android.gms: Large reply transaction of 1056768 bytes, interface descriptor , code 46
+--
+12-28 13:00:20.609  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@3a0b3890]
+12-28 13:00:21.104  1650  1650 I Finsky  : [2] ogn.onStartJob(128): SCH: job service start with id 9075.
+12-28 13:00:21.106  1650  1959 I Finsky  : [59] obt.a(549): SCH: Satisfied jobs for 9075 are: 12-1
+--
+12-28 13:00:21.610  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@65c24b39]
+12-28 13:00:21.878   567   656 D ActivityManager: freezing 2316 com.android.vending:quick_launch
+12-28 13:00:22.609  1860  2087 W WHS_HealthServiceCallba: Stats Data Point not stored! No Active Exercise/ASTA request in progress!
+12-28 13:00:22.610  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@4efbdb62]
+12-28 13:00:23.237   913  1817 D Wear_NetworkService: Error writing to device
+12-28 13:00:23.237   913  1817 D Wear_NetworkService: java.net.ConnectException: failed to connect to /127.0.0.1 (port 5601) from /:: (port 42178): connect failed: ECONNREFUSED (Connection refused)
+--
+12-28 13:00:23.611  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@81f05cb]
+12-28 13:00:24.610  1860  2087 W WHS_HealthServiceCallba: Stats Data Point not stored! No Active Exercise/ASTA request in progress!
+12-28 13:00:24.611  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@44a57734]
+12-28 13:00:24.665  1098  2093 I NullBinder: NullBinder for com.google.android.gms.auth.cryptauth.cryptauthservice.START triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 10051, calling pid: 913
+12-28 13:00:24.665  1098  2093 W gle.android.gms: Large reply transaction of 1056768 bytes, interface descriptor , code 46
+--
+12-28 13:00:25.612  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@10b4e6dd]
+12-28 13:00:26.162  3970  3970 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-28 13:00:26.163  3970  3970 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+--
+12-28 13:00:26.613  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@901e9c06]
+12-28 13:00:26.907  3974  3974 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-28 13:00:26.907  3974  3974 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+--
+12-28 13:00:27.613  3235  3235 I DWF:WearHealthProvider: passiveMonitoringClient callback heartRate onDataReceived: [androidx.health.services.client.data.SampleDataPoint@8c8b762f]
+12-28 13:00:27.653  3978  3978 W screencap: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: SurfaceFlingerAIDL
+12-28 13:00:27.654  3978  3978 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
