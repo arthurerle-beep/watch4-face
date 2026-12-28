@@ -73,7 +73,7 @@
 </PartAnimatedImage>
 </Default>
 </Condition>
-<PartAnimatedImage x="91" y="220" width="204" height="98" >
+<PartAnimatedImage x="86" y="220" width="212" height="98" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
 <AnimatedImage resource="velo_minuti" format="WEBP"/>
 </PartAnimatedImage>
@@ -479,12 +479,7 @@
 </Expressions>
 <Compare expression="c0">
 <Group name="hr3" x="0" y="0" width="50" height="150" >
-<Group name="cifra_battito3_0" x="5" y="13" width="40" height="30" >
-<Group name="trema3_0" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
-<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
-<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<PartText x="0" y="0" width="40" height="30">
+<PartText x="5" y="13" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
 <Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 0, 1)"/>
@@ -492,38 +487,52 @@
 </Font>
 </Text>
 </PartText>
-</Group>
-</Group>
-<Group name="cifra_battito3_1" x="5" y="36" width="40" height="30" >
-<Group name="trema3_1" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
-<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
-<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<PartText x="0" y="0" width="40" height="30">
+<PartAnimatedImage x="10" y="16" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 0 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_c0" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="10" y="16" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 2 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_c1" format="WEBP"/>
+</PartAnimatedImage>
+<PartText x="5" y="36" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 4) % 5)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 1, 2)"/>
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 1, 2)"/>
 </Template>
 </Font>
 </Text>
 </PartText>
-</Group>
-</Group>
-<Group name="cifra_battito3_2" x="5" y="59" width="40" height="30" >
-<Group name="trema3_2" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
-<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
-<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<PartText x="0" y="0" width="40" height="30">
+<PartAnimatedImage x="10" y="39" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 0 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_d0" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="10" y="39" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 2 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_d1" format="WEBP"/>
+</PartAnimatedImage>
+<PartText x="5" y="59" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 7) % 10)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 2, 3)"/>
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 2, 3)"/>
 </Template>
 </Font>
 </Text>
 </PartText>
-</Group>
-</Group>
+<PartAnimatedImage x="10" y="62" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 0 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_u0" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="10" y="62" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 2 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_u1" format="WEBP"/>
+</PartAnimatedImage>
 <PartImage x="6" y="85" width="38" height="38" >
 <Image resource="batt_base"/>
 </PartImage>
@@ -557,52 +566,58 @@
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
 <AnimatedImage resource="velo_battitore" format="WEBP"/>
 </PartAnimatedImage>
-<PartAnimatedImage x="16" y="19" width="18" height="18" >
+<PartAnimatedImage x="10" y="16" width="30" height="23" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="rullo_033_c" format="WEBP"/>
+<AnimatedImage resource="rullob_033_c" format="WEBP"/>
 </PartAnimatedImage>
-<PartAnimatedImage x="16" y="42" width="18" height="18" >
+<PartAnimatedImage x="10" y="39" width="30" height="23" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="rullo_067_a" format="WEBP"/>
+<AnimatedImage resource="rullob_067_a" format="WEBP"/>
 </PartAnimatedImage>
-<PartAnimatedImage x="16" y="65" width="18" height="18" >
+<PartAnimatedImage x="10" y="62" width="30" height="23" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="rullo_100_b" format="WEBP"/>
+<AnimatedImage resource="rullob_100_b" format="WEBP"/>
 </PartAnimatedImage>
 </Group>
 </Compare>
 <Compare expression="c1">
 <Group name="hr2" x="0" y="0" width="50" height="150" >
-<Group name="cifra_battito2_0" x="5" y="13" width="40" height="30" >
-<Group name="trema2_0" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
-<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
-<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<PartText x="0" y="0" width="40" height="30">
+<PartText x="5" y="13" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 1) % 5)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 0, 1)"/>
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 0, 1)"/>
 </Template>
 </Font>
 </Text>
 </PartText>
-</Group>
-</Group>
-<Group name="cifra_battito2_1" x="5" y="36" width="40" height="30" >
-<Group name="trema2_1" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
-<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
-<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<PartText x="0" y="0" width="40" height="30">
+<PartAnimatedImage x="10" y="16" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 0 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_d0" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="10" y="16" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 2 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_d1" format="WEBP"/>
+</PartAnimatedImage>
+<PartText x="5" y="36" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 4) % 10)) : subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 1, 2)"/>
+<Template>%s<Parameter expression="subText(numberFormat(&quot;0&quot;, round(clamp([HEART_RATE], 0, 240))), 1, 2)"/>
 </Template>
 </Font>
 </Text>
 </PartText>
-</Group>
-</Group>
+<PartAnimatedImage x="10" y="39" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 0 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_u0" format="WEBP"/>
+</PartAnimatedImage>
+<PartAnimatedImage x="10" y="39" width="30" height="23" >
+<Transform target="alpha" value="[SECOND] % 4 == 2 ? 255 : 0"/>
+<AnimationController play="ON_NEXT_SECOND" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="HIDE" afterPlaying="HIDE"/>
+<AnimatedImage resource="trema_u1" format="WEBP"/>
+</PartAnimatedImage>
 <PartImage x="6" y="62" width="38" height="38" >
 <Image resource="batt_base"/>
 </PartImage>
@@ -636,48 +651,34 @@
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
 <AnimatedImage resource="velo_battitore" format="WEBP"/>
 </PartAnimatedImage>
-<PartAnimatedImage x="16" y="19" width="18" height="18" >
+<PartAnimatedImage x="10" y="16" width="30" height="23" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="rullo_050_c" format="WEBP"/>
+<AnimatedImage resource="rullob_050_c" format="WEBP"/>
 </PartAnimatedImage>
-<PartAnimatedImage x="16" y="42" width="18" height="18" >
+<PartAnimatedImage x="10" y="39" width="30" height="23" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+<AnimatedImage resource="rullob_100_a" format="WEBP"/>
 </PartAnimatedImage>
 </Group>
 </Compare>
 <Default>
 <Group name="hr0" x="0" y="0" width="50" height="150" >
-<Group name="cifra_battito0_0" x="5" y="13" width="40" height="30" >
-<Group name="trema0_0" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
-<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
-<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? 8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<PartText x="0" y="0" width="40" height="30">
+<PartText x="5" y="13" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (5 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 2 + 1) % 5)) : &quot;-&quot;"/>
+<Template>%s<Parameter expression="&quot;-&quot;"/>
 </Template>
 </Font>
 </Text>
 </PartText>
-</Group>
-</Group>
-<Group name="cifra_battito0_1" x="5" y="36" width="40" height="30" >
-<Group name="trema0_1" x="0" y="0" width="40" height="30" pivotX="0.5" pivotY="0.5">
-<Transform target="y" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -3.2 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159) : 0"/>
-<Transform target="x" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -1.8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<Transform target="angle" value="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 300) ? -8 * (1 - [MILLISECOND] / 300) * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0"/>
-<PartText x="0" y="0" width="40" height="30">
+<PartText x="5" y="36" width="40" height="30">
 <Text align="CENTER" ellipsis="FALSE" maxLines="1">
 <Font family="cifre" size="22.82" color="#fff5923e">
-<Template>%s<Parameter expression="([SECOND] % 2 == 0 &amp;&amp; [MILLISECOND] &lt; 240) ? numberFormat(&quot;0&quot;, (0 + ([SECOND] * 3 + floor([MILLISECOND] / 60) * 7 + 4) % 10)) : &quot;-&quot;"/>
+<Template>%s<Parameter expression="&quot;-&quot;"/>
 </Template>
 </Font>
 </Text>
 </PartText>
-</Group>
-</Group>
 <PartImage x="6" y="62" width="38" height="38" >
 <Image resource="batt_base"/>
 </PartImage>
@@ -711,13 +712,13 @@
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
 <AnimatedImage resource="velo_battitore" format="WEBP"/>
 </PartAnimatedImage>
-<PartAnimatedImage x="16" y="19" width="18" height="18" >
+<PartAnimatedImage x="10" y="16" width="30" height="23" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="rullo_050_c" format="WEBP"/>
+<AnimatedImage resource="rullob_050_c" format="WEBP"/>
 </PartAnimatedImage>
-<PartAnimatedImage x="16" y="42" width="18" height="18" >
+<PartAnimatedImage x="10" y="39" width="30" height="23" >
 <AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/>
-<AnimatedImage resource="rullo_100_a" format="WEBP"/>
+<AnimatedImage resource="rullob_100_a" format="WEBP"/>
 </PartAnimatedImage>
 </Group>
 </Default>

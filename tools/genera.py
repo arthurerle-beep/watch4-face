@@ -153,11 +153,12 @@ opac=lambda p:.2+.8*min(1,(p-.4)/.45) if p>=.4-1e-6 else 0
 
 DH=18.15; HI=26*DH/15; BIG=96.8
 SW,SHH=18,18            # casella di una cifra piccola, in pixel
+HW,HHH=30,23            # casella delle cifre del battito: piu' larga, contiene il tremolio
 FRAC=sorted({(i+1)/n for n in range(1,6) for i in range(n)})
-def reels():
+def reels(SW=SW,SHH=SHH,pre='rullo',fracs=FRAC):
     """rulli: coprono la cifra vera con numeri che scorrono e si fermano a 1.75 s * frazione"""
     ow,oh=SW/K,SHH/K; name={}
-    for f in FRAC:
+    for f in fracs:
         for seed in range(3):
             rg=np.random.default_rng(int(f*1000)+seed*7919); st=[str(v) for v in rg.integers(0,10,80)]; stop=2.0+1.75*f; dt=1/30; fr=[black(np.ones((SHH,SW),np.float32)) for _ in range(60)]; t=2.0
             while t<4.25-1e-6:
@@ -170,8 +171,20 @@ def reels():
                     a,b=layer(R,SW,SHH); fr.append(rgba(a,np.ones_like(b)))
                 else: fr.append(black(al*(1-o)))
                 t+=dt
-            fr.append(black(np.zeros((SHH,SW),np.float32))); n=f'rullo_{round(f*100):03d}_{"abc"[seed]}'; webp(n,fr,33); name[f,seed]=n
+            fr.append(black(np.zeros((SHH,SW),np.float32))); n=f'{pre}_{round(f*100):03d}_{"abc"[seed]}'; webp(n,fr,33); name[f,seed]=n
     return name
+BAD={'d':('6957','7586'),'u':('8175','0629'),'c':('1111','1111')}          # 4 numeri sbagliati: decine, unita', centinaia
+def shake():
+    """la botta fa tremare il contatore: 8 fotogrammi di cifre sbagliate, 2 di assestamento, poi torna quella vera"""
+    ow,oh=HW/K,HHH/K
+    for kind,sets in BAD.items():
+        for v,seq in enumerate(sets):
+            fr=[]
+            for i in range(8):
+                am=(1-i/10)**1.1; dy=(-3.6,3.0,-2.8,2.4,-2.2,1.8,-1.4,1.0)[i]*am; dx=(1.6,-2.0,1.8,-1.4,1.6,-1.2,.8,-.6)[i]*am*(1 if kind!='u' else -1)
+                def R(x): x.translate(ow/2+dx,oh/2+dy); x.rotate(dx*.075); digit(x,seq[i//2],0,-DH/2,DH,ARAN)
+                a,b=layer(R,HW,HHH); fr.append(rgba(a,np.ones_like(b)))
+            fr+=[black(np.zeros((HHH,HW),np.float32)) for _ in range(2)]; webp(f'trema_{kind}{v}',fr,33)
 def veil(name,w,h,shape,op,fps=20):
     """velo nero che si dissolve; op(p)=opacita' raggiunta dal contenuto sotto"""
     n=int(TOT*fps); fr=[]
@@ -207,8 +220,8 @@ def main():
     X0,Y0,W,Hh=48,78,214,106; sx,sy=xx[Y0:Y0+Hh,X0:X0+W],yy[Y0:Y0+Hh,X0:X0+W]
     for nm,right in(('s',216),('m',250),('l',281)):
         e=np.clip((sx-58)/7,0,1)*np.clip((right+7-sx)/7,0,1)*np.clip((sy-92)/6,0,1)*np.clip((203-sy)/6,0,1)*np.clip((np.hypot(sx-SX,sy-HY)-SR-2)/5,0,1); veil(f'velo_ore_{nm}',W,Hh,e,big(.15,.60))
-    g=np.mgrid[0:98,0:204].astype(np.float32); e=np.clip((g[1]+.5)/5,0,1)*np.clip((203.5-g[1])/5,0,1)*np.clip((g[0]+.5)/5,0,1)*np.clip((97.5-g[0])/5,0,1); veil('velo_minuti',204,98,e,big(.20,.70))
-    veil('velo_icona',24,28,np.ones((28,24),np.float32),opac); veil('velo_battitore',38,38,np.ones((38,38),np.float32),opac); reels()
+    g=np.mgrid[0:98,0:212].astype(np.float32); e=np.clip((g[1]+.5)/5,0,1)*np.clip((211.5-g[1])/5,0,1)*np.clip((g[0]+.5)/5,0,1)*np.clip((97.5-g[0])/5,0,1); veil('velo_minuti',212,98,e,big(.20,.70))
+    veil('velo_icona',24,28,np.ones((28,24),np.float32),opac); veil('velo_battitore',38,38,np.ones((38,38),np.float32),opac); reels(); reels(HW,HHH,'rullob',[1/3,1/2,2/3,1.]); shake()
     # schermo sempre attivo: solo i contorni sottili
     th=layer(lambda x:(x.set_line_width(1.3),x.arc(SX,HY,SR,PI,2*PI),x.stroke()))[1]*UP[...,None]; r2=(np.clip(1-np.abs(D2-R2+.6)*K,0,1)*s.out)[...,None]; hz=(np.exp(-np.abs(yy-HY)*1.6)*np.clip(1-np.abs(xx-SX)/420,0,1)**1.3*np.clip((222-RC)/20,0,1))[...,None]*.6
     m=np.clip(th+r2+hz,0,1); png('riposo',m*RIM*.62,m*.62)

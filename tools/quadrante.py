@@ -7,9 +7,9 @@ AMB0='<Variant mode="AMBIENT" target="alpha" value="0"/>'
 tr=lambda t,v:f'<Transform target="{t}" value="{v}"/>'
 esc=lambda e:e.replace('&','&amp;').replace('<','&lt;').replace('"',Q)
 def img(res,x,y,w,h,extra='',attr=''): return f'<PartImage x="{x}" y="{y}" width="{w}" height="{h}" {attr}>{extra}<Image resource="{res}"/></PartImage>'
-def anim(res,x,y,w,h,extra='',attr=''):
+def anim(res,x,y,w,h,extra='',attr='',play='ON_VISIBLE',before='FIRST_FRAME'):
     return (f'<PartAnimatedImage x="{x}" y="{y}" width="{w}" height="{h}" {attr}>{extra}'
-            f'<AnimationController play="ON_VISIBLE" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="FIRST_FRAME" afterPlaying="HIDE"/><AnimatedImage resource="{res}" format="WEBP"/></PartAnimatedImage>')
+            f'<AnimationController play="{play}" repeat="FALSE" loopCount="1" resumePlayBack="FALSE" beforePlaying="{before}" afterPlaying="HIDE"/><AnimatedImage resource="{res}" format="WEBP"/></PartAnimatedImage>')
 def text(expr,x,y,w,h,size,col,align='CENTER',extra=''):
     return (f'<PartText x="{x}" y="{y}" width="{w}" height="{h}">{extra}<Text align="{align}" ellipsis="FALSE" maxLines="1"><Font family="cifre" size="{size:.2f}" color="#ff{col}">'
             f'<Template>%s<Parameter expression="{esc(expr)}"/></Template></Font></Text></PartText>')
@@ -38,25 +38,19 @@ def main():
         ic=img('ico_batteria_corpo',P(X2)-9,cy-13,18,26)+''.join(img(f'ico_batteria_{q}',P(X2)-9,cy-13,18,26,tr('alpha',esc(f'[BATTERY_PERCENT] > {q*33} ? 255 : 64'))) for q in range(3))
         return group(f'batteria{n}',y+ic+anim('velo_icona',P(X2)-12,cy-14,24,28)+''.join(reel((i+1)/n,X2,TOP+i*st) for i in range(n)))
     # --- battito: ogni 2 secondi il colpo fa tremare il contatore per 0,3 s
-    shake='([SECOND] % 2 == 0 && [MILLISECOND] < 300)'; amp='(1 - [MILLISECOND] / 300)'; wrong='([SECOND] % 2 == 0 && [MILLISECOND] < 240)'
-    def heart(n):
+    def heart(n,ok=True):
         y=''
         for i in range(n):
-            e=1 if i%2==0 else -1; real=f'subText({h}, {i}, {i+1})' if n!=9 else '"-"'
-            base=5 if i==n-2 else 0; mod=5 if i==n-2 else 10
-            k=f'({base} + ([SECOND] * 3 + floor([MILLISECOND] / 60) * {7 if i==n-1 else 2} + {i*3+1}) % {mod})'
-            ex=f'{wrong} ? numberFormat("0", {k}) : {real}' if i>=n-2 else real
-            t=tr('y',esc(f'{shake} ? {-3.2:.1f} * {amp} * cos([MILLISECOND] / 60 * 3.14159) : 0'))+tr('x',esc(f'{shake} ? {1.8*e:.1f} * {amp} * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0'))+tr('angle',esc(f'{shake} ? {8*e} * {amp} * cos([MILLISECOND] / 60 * 3.14159 + 0.6) : 0'))
-            cy=P(TOP+i*ST+DH/2)-P(TOP)+20
-            y+=group(f'cifra_battito{n}_{i}',group(f'trema{n}_{i}',text(ex,0,0,40,30,DH*K/.7,ARAN),0,0,40,30,t,'pivotX="0.5" pivotY="0.5"'),5,cy-15,40,30)
+            cy=P(TOP+i*ST+DH/2)-P(TOP)+20; y+=text(f'subText({h}, {i}, {i+1})' if ok else '"-"',5,cy-15,40,30,DH*K/.7,ARAN); kind='u' if i==n-1 else 'd' if i==n-2 else 'c'
+            if ok:
+                for v in(0,1): y+=anim(f'trema_{kind}{v}',10,cy-12,30,23,tr('alpha',esc(f'[SECOND] % 4 == {v*2} ? 255 : 0')),play='ON_NEXT_SECOND',before='HIDE')
         by=P(TOP+n*ST+HI/2+1)-P(TOP)+20-19; p='([MILLISECOND] / 1000)'; q=f'clamp(({p} - 0.45) / 0.25, 0, 1)'; d=f'(({p} - 0.9) / 0.1)'
         up=f'({p} < 0.9 ? {q} * {q} * (3 - 2 * {q}) : 1 - {d} * {d})'
         y+=img('batt_base',6,by,38,38)+group(f'massa{n}',img('batt_massa',0,0,38,38),6,by,38,38,tr('y',esc(f'{by} - {7.5*HI/26*K:.2f} * {up}')))
         for w in range(5): y+=img(f'batt_onda_{w}',6,by,38,38,tr('alpha',esc(f'[MILLISECOND] >= {w*90} && [MILLISECOND] < {w*90+90} ? 255 : 0')))
-        return y+anim('velo_battitore',6,by,38,38)+''.join(anim(f'rullo_{round((i+1)/n*100):03d}_{"cab"[i%3]}',16,P(TOP+i*ST+DH/2)-P(TOP)+20-9,18,18) for i in range(n))
-    dash=''.join(text('"-"',5,P(TOP+i*ST+DH/2)-P(TOP)+5,40,30,DH*K/.7,ARAN) for i in range(2))
+        return y+anim('velo_battitore',6,by,38,38)+''.join(anim(f'rullob_{round((i+1)/n*100):03d}_{"cab"[i%3]}',10,P(TOP+i*ST+DH/2)-P(TOP)+20-12,30,23) for i in range(n))
     hx_=f'{(MX+TR*BIG/100+16.3+DH*.51)*K-25:.2f} + ({wid("[MINUTE_TENS_DIGIT]")} + {wid("[MINUTE_UNITS_DIGIT]")}) * {BIG/100*K:.4f}'
-    hr=group('battito',img('ombra_battito',0,0,50,120)+cond([(f'round({HR}) >= 100','%3%'),(f'round({HR}) >= 10','%2%')],'%0%').replace('%3%',group('hr3',heart(3),0,0,50,150)).replace('%2%',group('hr2',heart(2),0,0,50,150)).replace('%0%',group('hr0',heart(2).replace(esc(f'subText({h}, 0, 1)'),esc('"-"')).replace(esc(f'subText({h}, 1, 2)'),esc('"-"')).replace('2_','0_').replace('massa2','massa0'),0,0,50,150)),0,P(TOP)-20,50,150,tr('x',esc(hx_)))
+    hr=group('battito',img('ombra_battito',0,0,50,120)+cond([(f'round({HR}) >= 100','%3%'),(f'round({HR}) >= 10','%2%')],'%0%').replace('%3%',group('hr3',heart(3),0,0,50,150)).replace('%2%',group('hr2',heart(2),0,0,50,150)).replace('%0%',group('hr0',heart(2,False).replace('massa2','massa0'),0,0,50,150)),0,P(TOP)-20,50,150,tr('x',esc(hx_)))
     # --- pianeta dei secondi, con il bordo sempre rivolto al sole
     th='([SECOND_MILLISECOND] * 6)'; rd=f'({th} * 0.0174532925)'; dx=f'(103 - 203 * sin({rd}))'; dy=f'(203 * cos({rd}))'
     ang=esc(f'atan({dy} / {dx}) * 57.29578 + ({dx} < 0 ? 180 : 0) - {th}')
@@ -69,7 +63,7 @@ def main():
     # con PROVA=1 si usano valori finti e si mostrano i valori grezzi (solo per il collaudo)
     dbg=os.environ.get('PROVA'); spia=[f'<PartText x="110" y="{20+i*17}" width="180" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="13" color="#ffffffff"><Template>%s<Parameter expression="{esc(e)}"/></Template></Font></Text></PartText>' for i,e in enumerate(['[HEART_RATE]','numberFormat("0", round(clamp([HEART_RATE], 0, 240)))','textLength([HEART_RATE])','[STEP_COUNT]'])] if dbg=='spia' else []
     vivo=''.join([img('sfondo',0,0,396,396),anim('intro_cielo',0,0,396,199),anim('intro_deserto',0,199,396,197),
-        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), pl, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-4,P(TOP)-6,204,98),
+        img('ombra_minuti',0,P(TOP-8)-14,150,124,tr('x',mr)), pl, ore(CREMA),minu(ARAN),veli, anim('velo_minuti',P(MX)-9,P(TOP)-6,212,98),
         cond([('[STEP_COUNT] >= 10000',steps(5)),('[STEP_COUNT] >= 1000',steps(4)),('[STEP_COUNT] >= 100',steps(3)),('[STEP_COUNT] >= 10',steps(2))],steps(1)),
         cond([('[BATTERY_PERCENT] >= 100',batt(3)),('[BATTERY_PERCENT] >= 10',batt(2))],batt(1)), hr, *spia])
     riposo=img('riposo',0,0,396,396)+ore('b8ad9c')+minu('b0692d')
